@@ -1,0 +1,917 @@
+{
+ "week": "2026-12-02 to 2026-12-08",
+ "language": "en",
+ "audience": "global",
+ "links": {
+  "site": "https://thesocialecho.app",
+  "app_store": "https://apps.apple.com/us/app/echoes-leave-a-mark/id6769210424",
+  "google_play": "https://play.google.com/store/apps/details?id=com.echoes.thesocialecho",
+  "download": "https://thesocialecho.app/#get"
+ },
+ "cta": {
+  "instagram": "Free on iPhone & Android — link in bio: thesocialecho.app/#get",
+  "tiktok": "Free on iPhone & Android — link in bio: thesocialecho.app/#get",
+  "facebook": "Free on iPhone & Android: https://thesocialecho.app/#get"
+ },
+ "hook_rule": "First screen is a question hook, visible from frame 0; the caption's first line is the same question.",
+ "posts": [
+  {
+   "id": "w4-01",
+   "date": "2026-12-02",
+   "theme": "voices-within-a-short-walk",
+   "video": "w4-01_nearby_v1.mp4",
+   "end": "end_card",
+   "hook_mode": "open_loop",
+   "caption_style": "specificity",
+   "hook_drafts": {
+    "tension": [
+     "Who stood here before you and spoke?",
+     "What did a stranger say 20 steps away?",
+     "Are you walking past voices right now?"
+    ],
+    "counterintuitive": [
+     "Is your street louder than it sounds?",
+     "Is the quietest street the fullest?",
+     "Why is this empty corner so full?"
+    ],
+    "feeling": [
+     "Ever felt someone was just here?",
+     "Ever wished a place would tell you more?",
+     "Ever walked a street and felt alone on it?"
+    ],
+    "open_loop": [
+     "How many voices are around you now?",
+     "What's hiding within a short walk?",
+     "Who left something near you today?"
+    ]
+   },
+   "winner": "How many voices are around you now?",
+   "screens": [
+    [
+     "How many voices",
+     "are around you now?"
+    ],
+    [
+     "Strangers left them",
+     "a short walk away."
+    ],
+    [
+     "Walk there.",
+     "Press play."
+    ]
+   ],
+   "shots": [
+    [
+     {
+      "still": "map_2d",
+      "dur": 1.6,
+      "zoom": [
+       1.0,
+       1.14
+      ],
+      "pan": [
+       0,
+       -20
+      ]
+     },
+     {
+      "clip": "ar_portals",
+      "from": 0.0,
+      "dur": 1.4,
+      "speed": 0.86
+     }
+    ],
+    [
+     {
+      "clip": "ai_phone_map",
+      "from": 0.1,
+      "dur": 2.6,
+      "speed": 1.0
+     }
+    ],
+    [
+     {
+      "clip": "ai_woman_listen",
+      "from": 0.6,
+      "dur": 1.4,
+      "speed": 1.0
+     },
+     {
+      "clip": "ar_voicecard",
+      "from": 0.6,
+      "dur": 1.2,
+      "speed": 1.0
+     }
+    ]
+   ],
+   "retention_notes": "v0 screen 2 'echoes are voice notes left at places' was a definition (swipe point at ~3s, see audit #2) -> replaced by 'Strangers left them a short walk away' which answers 'how many' with a closer, more personal gap (who? where?). v0 had a 4th screen about the 3D map: cut, it delayed the payoff. Payoff is the action (walk, play) on the last text screen. Hook cut to 2 lines (audit #2).",
+   "caption_versions": {
+    "specificity": "How many voices are around you now?\n\nOpen echoes and the map shows the voice notes people left nearby, each pinned to the exact spot where it was recorded: a doorway, a bench, a bus stop. Walk there and press play. Turn on Echoes nearby and your phone tells you when you pass one, even with the app closed.\n\nGuess: how many do you think are on your street? One number in the comments.",
+    "simplicity": "How many voices are around you now?\n\nPeople leave voice notes at places on echoes. Walk there, press play.\n\nGuess how many are on your street. One number in the comments.",
+    "pov": "How many voices are around you now?\n\nWe think every street is full, it just doesn't sound like it. On echoes the voices people leave stay at the spot where they said them, until you walk by.\n\nGuess how many are on your street. One number in the comments."
+   },
+   "hashtags": {
+    "instagram": [
+     "#echoes",
+     "#voicenotes",
+     "#citywalk",
+     "#hiddenstories",
+     "#leaveyourmark"
+    ],
+    "tiktok": [
+     "#echoes",
+     "#voicenotes",
+     "#citywalk",
+     "#leaveyourmark"
+    ],
+    "facebook": [
+     "#echoes",
+     "#citywalk"
+    ]
+   },
+   "caption": "How many voices are around you now?\n\nOpen echoes and the map shows the voice notes people left nearby, each pinned to the exact spot where it was recorded: a doorway, a bench, a bus stop. Walk there and press play. Turn on Echoes nearby and your phone tells you when you pass one, even with the app closed.\n\nGuess: how many do you think are on your street? One number in the comments.",
+   "renderer": "render2.py"
+  },
+  {
+   "id": "w4-02",
+   "date": "2026-12-03",
+   "theme": "voice-tip-vs-star-ratings",
+   "video": "w4-02_stars_v1.mp4",
+   "end": "end_card_b",
+   "hook_mode": "counterintuitive",
+   "caption_style": "pov",
+   "hook_drafts": {
+    "tension": [
+     "Did 5 stars just ruin your dinner?",
+     "Who wrote that review, really?",
+     "Why is the 4.8 place always empty?"
+    ],
+    "counterintuitive": [
+     "Would you trust a voice over 5 stars?",
+     "Are star ratings the worst advice?",
+     "Is one voice worth 1,000 reviews?"
+    ],
+    "feeling": [
+     "Ever trusted the stars and regretted it?",
+     "Ever wished a local just told you?",
+     "Ever stood outside a place, unsure?"
+    ],
+    "open_loop": [
+     "What did a local whisper at this door?",
+     "What's the tip nobody types?",
+     "What do regulars know that you don't?"
+    ]
+   },
+   "winner": "Would you trust a voice over 5 stars?",
+   "screens": [
+    [
+     "Would you trust a",
+     "voice over 5 stars?"
+    ],
+    [
+     "A local, at the door:",
+     "“Skip the menu.",
+     "Ask for the soup.”"
+    ],
+    [
+     "On echoes, the tip",
+     "stays at the place."
+    ]
+   ],
+   "shots": [
+    [
+     {
+      "clip": "ai_street_orb",
+      "from": 0.4,
+      "dur": 1.8,
+      "speed": 1.0
+     },
+     {
+      "clip": "ai_orb_pavement",
+      "from": 0.2,
+      "dur": 1.2,
+      "speed": 1.0
+     }
+    ],
+    [
+     {
+      "clip": "ai_woman_listen",
+      "from": 1.6,
+      "dur": 1.8,
+      "speed": 1.0
+     },
+     {
+      "clip": "ar_voicecard",
+      "from": 0.0,
+      "dur": 0.8,
+      "speed": 1.0
+     }
+    ],
+    [
+     {
+      "still": "map_3d",
+      "dur": 1.3,
+      "zoom": [
+       1.12,
+       1.0
+      ],
+      "pan": [
+       0,
+       10
+      ]
+     },
+     {
+      "clip": "ai_finger_record",
+      "from": 0.0,
+      "dur": 0.55,
+      "speed": 1.0
+     },
+     {
+      "clip": "ar_reflection",
+      "from": 2.0,
+      "dur": 0.75,
+      "speed": 1.0
+     }
+    ]
+   ],
+   "retention_notes": "v0 screen 2 'Stars tell you what. Voices tell you how' was abstract (no picture in the head) -> replaced by an exact quoted tip, which pays the hook's claim with a concrete example. Screen 3 explains the mechanic only after the example has landed. Cut a v0 screen 'Reviews are typed by strangers' — it argued instead of showed.",
+   "caption_versions": {
+    "specificity": "Would you trust a voice over 5 stars?\n\nA star rating can't tell you to skip the menu and ask for the soup. A local standing at the door can. On echoes that tip is a short voice note pinned to the place, and anyone who walks up can hear it.\n\nWhat's the one tip you'd leave at your favourite spot? Five words max.",
+    "simplicity": "Would you trust a voice over 5 stars?\n\nOn echoes, locals leave tips as voice notes, right at the place.\n\nYour best tip in five words. Go.",
+    "pov": "Would you trust a voice over 5 stars?\n\nWe would. Stars average everyone into the same 4.6. A voice at the door tells you what to order, when to come and who to ask for. On echoes that tip is a voice note pinned to the place itself.\n\nDisagree? Tell us the last time a star rating saved your night. Or drop your best tip in five words."
+   },
+   "hashtags": {
+    "instagram": [
+     "#echoes",
+     "#localtips",
+     "#hiddengems",
+     "#foodtips",
+     "#leaveyourmark"
+    ],
+    "tiktok": [
+     "#echoes",
+     "#localtips",
+     "#hiddengems",
+     "#leaveyourmark"
+    ],
+    "facebook": [
+     "#echoes",
+     "#localtips"
+    ]
+   },
+   "caption": "Would you trust a voice over 5 stars?\n\nWe would. Stars average everyone into the same 4.6. A voice at the door tells you what to order, when to come and who to ask for. On echoes that tip is a voice note pinned to the place itself.\n\nDisagree? Tell us the last time a star rating saved your night. Or drop your best tip in five words.",
+   "renderer": "render2.py"
+  },
+  {
+   "id": "w4-03",
+   "date": "2026-12-04",
+   "theme": "series-if-this-place-could-talk-alley-ep1",
+   "video": "w4-03_alley_v1.mp4",
+   "end": "end_card",
+   "hook_mode": "open_loop",
+   "caption_style": "pov",
+   "hook_drafts": {
+    "tension": [
+     "Who apologised in this alley at 2 a.m.?",
+     "What happened behind this wall last night?",
+     "Who ran down this alley crying?"
+    ],
+    "counterintuitive": [
+     "Is this alley the best secret keeper in town?",
+     "Do walls remember more than people?",
+     "Is the ugliest street the most loved?"
+    ],
+    "feeling": [
+     "Ever had your first kiss somewhere like this?",
+     "Ever made up with someone in an alley?",
+     "Ever walked past where it all happened?"
+    ],
+    "open_loop": [
+     "What would this alley confess?",
+     "What's the last thing this wall heard?",
+     "Whose secret is in this alley?"
+    ]
+   },
+   "winner": "What would this alley confess?",
+   "screens": [
+    [
+     "What would this",
+     "alley confess?"
+    ],
+    [
+     "The first kiss.",
+     "The fight. The sorry."
+    ],
+    [
+     "Brick walls hear it all.",
+     "Then forget it."
+    ],
+    [
+     "Leave yours here.",
+     "This alley keeps it."
+    ]
+   ],
+   "shots": [
+    [
+     {
+      "clip": "ai_alley_orb",
+      "from": 0.0,
+      "dur": 3.0,
+      "speed": 1.0
+     }
+    ],
+    [
+     {
+      "clip": "ai_street_orb",
+      "from": 1.6,
+      "dur": 1.4,
+      "speed": 1.0
+     },
+     {
+      "clip": "ai_waterfront",
+      "from": 0.5,
+      "dur": 1.2,
+      "speed": 1.0
+     }
+    ],
+    [
+     {
+      "clip": "ai_alley_orb",
+      "from": 3.4,
+      "dur": 2.6,
+      "speed": 1.0
+     }
+    ],
+    [
+     {
+      "clip": "ar_reflection",
+      "from": 4.0,
+      "dur": 1.5,
+      "speed": 1.0
+     },
+     {
+      "clip": "ar_portals",
+      "from": 0.0,
+      "dur": 1.1,
+      "speed": 1.0
+     }
+    ]
+   ],
+   "retention_notes": "Series 'If this place could talk' finally airs (bench w2 and river w3 never published). Episode 1 = an alley (new place). v0 screen 2 listed places ('alleys hear everything') = restated hook -> replaced by three story beats in 6 words. Screen 3 adds the loss ('then forget it') so the payoff 'this alley keeps it' resolves it. 4 screens kept because each one turns the story; total 13.4s incl. end card.",
+   "caption_versions": {
+    "specificity": "What would this alley confess?\n\nA first kiss at 2 a.m. A fight on the way home. The sorry that came ten minutes later. On echoes you can leave a short voice note right there, pinned to that alley, for whoever walks through next.\n\nEpisode 1 of “If this place could talk”. A new place every Friday — follow for episode 2.",
+    "simplicity": "What would this alley confess?\n\nIt heard the kiss, the fight and the sorry. It kept none of it. Leave yours on echoes and it stays.\n\nEpisode 1 of “If this place could talk”. New place every Friday.",
+    "pov": "What would this alley confess?\n\nThe first kiss. The fight. The sorry ten minutes later. We think the places that saw the most of your life deserve to keep a bit of it. On echoes a voice note stays exactly where you said it.\n\nEpisode 1 of “If this place could talk” — a new place every Friday. Follow for episode 2, and name the place that should talk next."
+   },
+   "hashtags": {
+    "instagram": [
+     "#echoes",
+     "#ifthisplacecouldtalk",
+     "#citynights",
+     "#storiesofthestreet",
+     "#leaveyourmark"
+    ],
+    "tiktok": [
+     "#echoes",
+     "#ifthisplacecouldtalk",
+     "#citynights",
+     "#leaveyourmark"
+    ],
+    "facebook": [
+     "#echoes",
+     "#ifthisplacecouldtalk"
+    ]
+   },
+   "caption": "What would this alley confess?\n\nThe first kiss. The fight. The sorry ten minutes later. We think the places that saw the most of your life deserve to keep a bit of it. On echoes a voice note stays exactly where you said it.\n\nEpisode 1 of “If this place could talk” — a new place every Friday. Follow for episode 2, and name the place that should talk next.",
+   "renderer": "render2.py"
+  },
+  {
+   "id": "w4-04",
+   "date": "2026-12-05",
+   "theme": "group-chat-vs-place-friends-only",
+   "video": "w4-04_groupchat_v1.mp4",
+   "end": "end_card_b",
+   "hook_mode": "tension",
+   "caption_style": "simplicity",
+   "hook_drafts": {
+    "tension": [
+     "Does your group chat remember that night?",
+     "Who deleted the best voice note ever?",
+     "Is your best memory buried under memes?"
+    ],
+    "counterintuitive": [
+     "Is your group chat the worst place for memories?",
+     "Do your friends forget faster online?",
+     "Is a chat where memories go to die?"
+    ],
+    "feeling": [
+     "Ever scrolled for an hour to find one message?",
+     "Ever lost the voice note you loved most?",
+     "Ever told the story and nobody remembered?"
+    ],
+    "open_loop": [
+     "Where's the voice note from that night?",
+     "What did you all say on that rooftop?",
+     "Which night would your friends save?"
+    ]
+   },
+   "winner": "Does your group chat remember that night?",
+   "screens": [
+    [
+     "Does your group chat",
+     "remember that night?"
+    ],
+    [
+     "It's buried under",
+     "4,000 memes."
+    ],
+    [
+     "Leave it where it",
+     "happened. Friends only."
+    ]
+   ],
+   "shots": [
+    [
+     {
+      "clip": "ai_woman_smile",
+      "from": 0.0,
+      "dur": 1.6,
+      "speed": 1.0
+     },
+     {
+      "clip": "promo_hands",
+      "from": 0.0,
+      "dur": 0.95,
+      "speed": 1.0
+     },
+     {
+      "still": "map_2d",
+      "dur": 0.45,
+      "zoom": [
+       1.2,
+       1.25
+      ],
+      "pan": [
+       0,
+       0
+      ]
+     }
+    ],
+    [
+     {
+      "clip": "ai_phone_map",
+      "from": 1.0,
+      "dur": 1.4,
+      "speed": 1.0
+     },
+     {
+      "clip": "ai_beanie_raise",
+      "from": 5.6,
+      "dur": 1.2,
+      "speed": 1.0
+     }
+    ],
+    [
+     {
+      "clip": "ar_voicecard",
+      "from": 0.2,
+      "dur": 1.6,
+      "speed": 1.0
+     },
+     {
+      "still": "map_3d",
+      "dur": 1.0,
+      "zoom": [
+       1.0,
+       1.06
+      ],
+      "pan": [
+       0,
+       -15
+      ]
+     }
+    ]
+   ],
+   "retention_notes": "v0 screen 2 'Group chats move fast' was a generic truth -> replaced by an exact, slightly funny number (4,000 memes) that makes the viewer picture their own chat. Payoff combines the mechanic (place) and the control (friends only) in one line. 3 screens only, ~10.7s total (audit #2: shorter = higher completion).",
+   "caption_versions": {
+    "specificity": "Does your group chat remember that night?\n\nThe voice note from the rooftop is somewhere under 4,000 memes and a dinner poll. On echoes you can leave it at the rooftop itself and set it to friends only, so only your people can play it when they're back there.\n\nTag the friend who'd remember it differently.",
+    "simplicity": "Does your group chat remember that night?\n\nIt's buried under 4,000 memes. Leave it where it happened instead — friends only, on echoes.\n\nTag the friend who was there.",
+    "pov": "Does your group chat remember that night?\n\nIt doesn't. Chats are built to move on. We think the best nights belong to the place they happened, not to a thread. On echoes you leave the voice note there and choose who can hear it.\n\nTag the friend who was there."
+   },
+   "hashtags": {
+    "instagram": [
+     "#echoes",
+     "#bestfriends",
+     "#groupchat",
+     "#memories",
+     "#leaveyourmark"
+    ],
+    "tiktok": [
+     "#echoes",
+     "#groupchat",
+     "#besties",
+     "#leaveyourmark"
+    ],
+    "facebook": [
+     "#echoes",
+     "#friends"
+    ]
+   },
+   "caption": "Does your group chat remember that night?\n\nIt's buried under 4,000 memes. Leave it where it happened instead — friends only, on echoes.\n\nTag the friend who was there.",
+   "renderer": "render2.py"
+  },
+  {
+   "id": "w4-05",
+   "date": "2026-12-06",
+   "theme": "reflection-summer-in-december",
+   "video": "w4-05_july_v1.mp4",
+   "end": "end_card",
+   "hook_mode": "counterintuitive",
+   "caption_style": "specificity",
+   "hook_drafts": {
+    "tension": [
+     "Why is the sun out on this street at night?",
+     "Who left summer on this promenade?",
+     "What's glowing over this puddle?"
+    ],
+    "counterintuitive": [
+     "Why does this street look like July?",
+     "Can a December street play summer?",
+     "Is this the warmest spot in winter?"
+    ],
+    "feeling": [
+     "Miss how this place looked in summer?",
+     "Ever walked past a spot and missed July?",
+     "Ever wished you could see it like that again?"
+    ],
+    "open_loop": [
+     "What's inside this golden circle?",
+     "What did someone film right here?",
+     "What happens if you walk into this light?"
+    ]
+   },
+   "winner": "Why does this street look like July?",
+   "screens": [
+    [
+     "Why does this street",
+     "look like July?"
+    ],
+    [
+     "Someone filmed it",
+     "in summer. Right here."
+    ],
+    [
+     "Come back in December.",
+     "Watch it in AR."
+    ]
+   ],
+   "shots": [
+    [
+     {
+      "still": "portal_promenade",
+      "dur": 3.0,
+      "zoom": [
+       1.04,
+       1.12
+      ],
+      "pan": [
+       0,
+       -25
+      ]
+     }
+    ],
+    [
+     {
+      "still": "portal_waterfront",
+      "dur": 1.5,
+      "zoom": [
+       1.0,
+       1.07
+      ],
+      "pan": [
+       10,
+       0
+      ]
+     },
+     {
+      "clip": "ar_portals",
+      "from": 0.1,
+      "dur": 1.1,
+      "speed": 1.0
+     }
+    ],
+    [
+     {
+      "clip": "ar_reflection",
+      "from": 1.2,
+      "dur": 2.6,
+      "speed": 1.0
+     }
+    ]
+   ],
+   "retention_notes": "Frame 0 shows the answer-shaped mystery (a sunny day inside a golden portal on a wet night street) so the visual and the question match (audit #2). v0 screen 2 'This is a Reflection' named the feature too early -> replaced by the human action (someone filmed it here). Feature mechanic (AR, at the spot) only on the last screen; caption carries the 10-second / 3-free details.",
+   "caption_versions": {
+    "specificity": "Why does this street look like July?\n\nBecause someone filmed it in July and left it there. A Reflection on echoes is a video of up to 10 seconds, recorded in AR and left at the exact spot. The map only shows a preview; the full Reflection plays in AR when you're there. Everyone gets 3 free every 30 days.\n\nWhich season would you leave on your street? One word.",
+    "simplicity": "Why does this street look like July?\n\nSomeone left a summer Reflection here. Come back in December, lift your phone, watch it in AR.\n\nWhich season would you leave? One word.",
+    "pov": "Why does this street look like July?\n\nWe think the best weather a place ever had shouldn't disappear with the season. On echoes you can leave it there: a 10-second Reflection that plays in AR at that spot.\n\nWhich season would you leave on your street? One word."
+   },
+   "hashtags": {
+    "instagram": [
+     "#echoes",
+     "#augmentedreality",
+     "#reflections",
+     "#wintervibes",
+     "#leaveyourmark"
+    ],
+    "tiktok": [
+     "#echoes",
+     "#augmentedreality",
+     "#arapp",
+     "#leaveyourmark"
+    ],
+    "facebook": [
+     "#echoes",
+     "#AR"
+    ]
+   },
+   "caption": "Why does this street look like July?\n\nBecause someone filmed it in July and left it there. A Reflection on echoes is a video of up to 10 seconds, recorded in AR and left at the exact spot. The map only shows a preview; the full Reflection plays in AR when you're there. Everyone gets 3 free every 30 days.\n\nWhich season would you leave on your street? One word.",
+   "renderer": "render2.py"
+  },
+  {
+   "id": "w4-06",
+   "date": "2026-12-07",
+   "theme": "first-snow-voice",
+   "video": "w4-06_snow_v1.mp4",
+   "end": "end_card_b",
+   "hook_mode": "feeling",
+   "caption_style": "simplicity",
+   "hook_drafts": {
+    "tension": [
+     "What will you forget about this winter?",
+     "Whose voice will you lose from today?",
+     "Will you remember what they said in the snow?"
+    ],
+    "counterintuitive": [
+     "Is a photo the worst way to keep the snow?",
+     "Does snow sound better than it looks?",
+     "Why do snow photos feel so quiet?"
+    ],
+    "feeling": [
+     "Who did you see the first snow with?",
+     "Ever wish you'd recorded that first snow?",
+     "Remember the first thing they said?"
+    ],
+    "open_loop": [
+     "What did they shout when it started?",
+     "What's under this snowy tree?",
+     "Which voice belongs to this snow?"
+    ]
+   },
+   "winner": "Who did you see the first snow with?",
+   "screens": [
+    [
+     "Who did you see the",
+     "first snow with?"
+    ],
+    [
+     "The photo stays.",
+     "The voices don't."
+    ],
+    [
+     "Leave one where",
+     "the snow fell."
+    ]
+   ],
+   "shots": [
+    [
+     {
+      "clip": "ai_forest_wave",
+      "from": 1.0,
+      "dur": 3.0,
+      "speed": 1.0
+     }
+    ],
+    [
+     {
+      "clip": "ai_beanie_raise",
+      "from": 0.6,
+      "dur": 1.5,
+      "speed": 1.0
+     },
+     {
+      "clip": "ai_couple_bubble",
+      "from": 2.0,
+      "dur": 1.1,
+      "speed": 1.0
+     }
+    ],
+    [
+     {
+      "clip": "ai_finger_record",
+      "from": 0.0,
+      "dur": 0.55,
+      "speed": 1.0
+     },
+     {
+      "clip": "ai_forest_wave",
+      "from": 5.2,
+      "dur": 2.05,
+      "speed": 1.0
+     }
+    ]
+   ],
+   "retention_notes": "Seasonal + personal. v0 screen 2 'Snow melts. Memories fade.' was a cliché (predictable = swipe) -> 'The photo stays. The voices don't.' flips the expected loss. Payoff ties the action to the exact place. 3 screens, ~10.7s.",
+   "caption_versions": {
+    "specificity": "Who did you see the first snow with?\n\nYou'll keep the photo. You won't keep the shout when it started, or what they said with snow in their hair. On echoes you can leave a short voice note at the exact spot, for them, for your friends or just for you.\n\nWhere did you see the first snow this year? City only.",
+    "simplicity": "Who did you see the first snow with?\n\nThe photo stays. The voices don't. Leave one where the snow fell — on echoes.\n\nWhere did it snow first for you? City only.",
+    "pov": "Who did you see the first snow with?\n\nWe think a snow photo is the quietest kind of memory. The part you'll miss is how they sounded. On echoes that stays at the spot.\n\nWhere did it snow first for you? City only."
+   },
+   "hashtags": {
+    "instagram": [
+     "#echoes",
+     "#firstsnow",
+     "#winter",
+     "#voicenotes",
+     "#leaveyourmark"
+    ],
+    "tiktok": [
+     "#echoes",
+     "#firstsnow",
+     "#winter",
+     "#leaveyourmark"
+    ],
+    "facebook": [
+     "#echoes",
+     "#firstsnow"
+    ]
+   },
+   "caption": "Who did you see the first snow with?\n\nThe photo stays. The voices don't. Leave one where the snow fell — on echoes.\n\nWhere did it snow first for you? City only.",
+   "renderer": "render2.py"
+  },
+  {
+   "id": "w4-07",
+   "date": "2026-12-08",
+   "theme": "where-your-year-happened",
+   "video": "w4-07_year_v1.mp4",
+   "end": "end_card",
+   "hook_mode": "feeling",
+   "caption_style": "pov",
+   "hook_drafts": {
+    "tension": [
+     "What happens to this year when it ends?",
+     "Which places from 2026 will you forget first?",
+     "Is your year disappearing into your camera roll?"
+    ],
+    "counterintuitive": [
+     "Is your camera roll the wrong place for your year?",
+     "Did your year happen on a map?",
+     "Is your best memory a place, not a photo?"
+    ],
+    "feeling": [
+     "Where did your year actually happen?",
+     "Ever walk past a spot and feel the whole year?",
+     "Which corner knows your 2026 best?"
+    ],
+    "open_loop": [
+     "What would your year sound like on a map?",
+     "Which 5 places hold your year?",
+     "Where's the one place you'd leave this year?"
+    ]
+   },
+   "winner": "Where did your year actually happen?",
+   "screens": [
+    [
+     "Where did your year",
+     "actually happen?"
+    ],
+    [
+     "Not in your",
+     "camera roll."
+    ],
+    [
+     "On a corner. A bench.",
+     "A kitchen at 3 a.m."
+    ],
+    [
+     "Leave a voice at each.",
+     "Before the year ends."
+    ]
+   ],
+   "shots": [
+    [
+     {
+      "clip": "promo_aerial",
+      "from": 0.0,
+      "dur": 2.2,
+      "speed": 1.0
+     },
+     {
+      "still": "map_3d",
+      "dur": 0.8,
+      "zoom": [
+       1.0,
+       1.05
+      ],
+      "pan": [
+       0,
+       0
+      ]
+     }
+    ],
+    [
+     {
+      "clip": "ai_phone_map",
+      "from": 0.0,
+      "dur": 1.3,
+      "speed": 1.0
+     },
+     {
+      "clip": "promo_hands",
+      "from": 0.0,
+      "dur": 0.95,
+      "speed": 1.0
+     },
+     {
+      "still": "map_2d",
+      "dur": 0.35,
+      "zoom": [
+       1.15,
+       1.2
+      ],
+      "pan": [
+       0,
+       0
+      ]
+     }
+    ],
+    [
+     {
+      "clip": "ai_bench_ui",
+      "from": 0.0,
+      "dur": 1.5,
+      "speed": 1.0
+     },
+     {
+      "clip": "ai_city_grid",
+      "from": 4.5,
+      "dur": 1.1,
+      "speed": 1.0
+     }
+    ],
+    [
+     {
+      "still": "map_2d",
+      "dur": 1.5,
+      "zoom": [
+       1.18,
+       1.0
+      ],
+      "pan": [
+       0,
+       20
+      ]
+     },
+     {
+      "clip": "ai_finger_record",
+      "from": 0.0,
+      "dur": 0.55,
+      "speed": 1.0
+     },
+     {
+      "clip": "ar_voicecard",
+      "from": 1.6,
+      "dur": 0.55,
+      "speed": 1.0
+     }
+    ]
+   ],
+   "retention_notes": "Year-end reflection angle (new). v0 screen 2 '2026 is almost over' was a calendar fact (no tension) -> 'Not in your camera roll' contradicts the viewer's default answer. Screen 3 lists three specific places incl. an unexpected one (a kitchen at 3 a.m.) to keep curiosity. Payoff + soft deadline last.",
+   "caption_versions": {
+    "specificity": "Where did your year actually happen?\n\nNot in the 4,000 photos. On a corner where you got the news. A bench where you waited. A kitchen at 3 a.m. On echoes you can leave a voice note at each of those places before the year ends — public, friends only or just for you.\n\nName one place that held your year. Just the place.",
+    "simplicity": "Where did your year actually happen?\n\nA corner. A bench. A kitchen at 3 a.m. Leave a voice at each, before the year ends.\n\nName one place. Just the place.",
+    "pov": "Where did your year actually happen?\n\nNot in your camera roll. We think a year lives in about five places — a corner, a bench, a kitchen at 3 a.m. — and a recap video can't take you back to any of them. A voice note left at the spot can.\n\nName one place that held your year. Just the place."
+   },
+   "hashtags": {
+    "instagram": [
+     "#echoes",
+     "#yearinreview",
+     "#2026",
+     "#memories",
+     "#leaveyourmark"
+    ],
+    "tiktok": [
+     "#echoes",
+     "#yearinreview",
+     "#2026recap",
+     "#leaveyourmark"
+    ],
+    "facebook": [
+     "#echoes",
+     "#yearinreview"
+    ]
+   },
+   "caption": "Where did your year actually happen?\n\nNot in your camera roll. We think a year lives in about five places — a corner, a bench, a kitchen at 3 a.m. — and a recap video can't take you back to any of them. A voice note left at the spot can.\n\nName one place that held your year. Just the place.",
+   "renderer": "render2.py"
+  }
+ ]
+}
