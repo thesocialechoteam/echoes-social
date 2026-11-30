@@ -90,3 +90,34 @@ Facts re-checked on thesocialecho.app 2026-11-16 (places can be attached to echo
 
 Mode mix: feeling 2, open loop 2, tension 2, counterintuitive 1. Styles: specificity 3, simplicity 2, POV 2.
 Footage note: still no new recordings; the 21 library assets are now in their third week (map_2d/3d, ar_voicecard, ar_portals, ar_reflection in nearly every video). Asked George again for new screen recordings.
+
+
+## Week 4 (2026-12-02 → 2026-12-08)
+
+### Results feeding this week (Metricool, pulled 2026-11-30 ~11:30)
+Nothing has been published since 2026-11-10: week 2 failed (Metricool account limit) and week 3 was never scheduled (the 2026-11-23 run left no trace in the repo). Final week-1 numbers are unchanged from the 11-16 pull (IG w1-05 126 views / 35.2% view rate, the rest 12–45; TikTok 690–773 per post, w1-01 1720; FB 18–52). IG skip rate: 58% (w1-06) to 90% (w1-04). Followers: Instagram 12 (0 gained / 0 lost since 11-16), TikTok 53 (0 new). 0 comments, 0 saves, 0 shares on all published posts.
+Hook length vs IG 3s-view rate on week 1: 2-line hooks (w1-01 28.6%, w1-06 41.7%) vs 3-line hooks (w1-04 10.0%, w1-07 16.7%, w1-02/03/05 32–36%) — the shortest hook had the best hold.
+
+### Growth audit (Method A) — week 4
+1. **The account has been dark for 3 weeks.** 20 days with 0 posts after the launch week; any momentum from w1's TikTok push (1720 → ~750 baseline) is gone and the algorithm treats the account as new again. Fix: schedule this week once (no re-renders/updates after scheduling, each update creates a new post that can count toward the Metricool limit); December starts a new month, so the monthly limit should have reset — check on Monday 12-07 that the 12-02 → 12-06 posts actually show PUBLISHED, not ERROR.
+2. **Long hooks lose the viewer before the first cut.** 58–90% of IG viewers skip; avg watch 2.4–4.4s; the worst holds were 3-line hooks. Fix: every week-4 hook is 2 lines (≤20 chars each); frame 0 shows a picture that matches the question (a sunny day inside a portal on a winter street, a snowy forest, the alley itself); videos cut to 10.7s (hook + 2 screens) where the story allows, max 13.3s.
+3. **Still no reason to follow or to comment.** 0 follows from 14 published posts; the series announced twice never aired. Fix: the series *If this place could talk* finally airs Friday 12-04 as Episode 1 (an alley, new place), caption says "new place every Friday — follow for episode 2"; every caption ends with a one-word / one-number / tag-a-friend prompt that needs no app (guess a number, name a city, tag the friend who was there).
+
+Facts: thesocialecho.app could not be fetched this run (fetch permission prompt unanswered in the unattended run), so week 4 only uses facts already verified on 2026-11-16 (see week 3) — voice notes pinned to places, Echoes nearby notification even with the app closed, visibility incl. friends only, Reflections ≤10s in AR with map preview and full playback at the spot, 3 free Reflections per 30 days, free on iPhone & Android. Nothing about roadmap/dates. New angles only: voices within a short walk, voice tip vs star ratings, series ep. 1 alley, group chat vs place, a summer Reflection on a December street, first snow, where your year happened.
+
+12 hook drafts per post (4 modes × 3), 3 caption versions and retention notes are in week4_posts.json. All posts use AI + real footage → AI label on IG + TikTok. Videos: commit 9a29aa7.
+
+Scheduled 2026-11-30 11:36–11:38 (Metricool brand 7851174), all status PENDING:
+
+| Date | Post (hook) | Hook mode | Caption style | Instagram Reel 10:00 | Facebook Reel 12:00 | TikTok 18:00 |
+|---|---|---|---|---|---|---|
+| Wed 12-02 | w4-01 "How many voices are around you now?" | open loop | specificity | 447414866 | 447415490 | 447415513 |
+| Thu 12-03 | w4-02 "Would you trust a voice over 5 stars?" | counterintuitive | POV | 447415545 | 447415574 | 447415594 |
+| Fri 12-04 | w4-03 "What would this alley confess?" (series ep. 1) | open loop | POV | 447415636 | 447416493 | 447416523 |
+| Sat 12-05 | w4-04 "Does your group chat remember that night?" | tension | simplicity | 447416572 | 447416592 | 447416627 |
+| Sun 12-06 | w4-05 "Why does this street look like July?" | counterintuitive | specificity | 447416684 | 447416717 | 447416743 |
+| Mon 12-07 | w4-06 "Who did you see the first snow with?" | feeling | simplicity | 447417258 | 447417292 | 447417312 |
+| Tue 12-08 | w4-07 "Where did your year actually happen?" | feeling | POV | 447417352 | 447417380 | 447417419 |
+
+Mode mix: open loop 2, counterintuitive 2, feeling 2, tension 1. Styles: POV 3, specificity 2, simplicity 2. All hooks 2 lines.
+Footage note: still no new recordings — the same 21 assets for the fourth week (map_2d, ar_voicecard, ar_reflection, ai_phone_map, ai_finger_record in most videos). Asked George again for new screen recordings.
