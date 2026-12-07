@@ -1,0 +1,851 @@
+{
+ "week": "2026-12-09 to 2026-12-15",
+ "language": "en",
+ "audience": "global",
+ "links": {
+  "site": "https://thesocialecho.app",
+  "app_store": "https://apps.apple.com/us/app/echoes-leave-a-mark/id6769210424",
+  "google_play": "https://play.google.com/store/apps/details?id=com.echoes.thesocialecho",
+  "download": "https://thesocialecho.app/#get"
+ },
+ "cta": {
+  "instagram": "Free on iPhone & Android — link in bio: thesocialecho.app/#get",
+  "tiktok": "Free on iPhone & Android — link in bio: thesocialecho.app/#get",
+  "facebook": "Free on iPhone & Android: https://thesocialecho.app/#get"
+ },
+ "hook_rule": "First screen is a question hook, visible from frame 0; the caption's first line is the same question.",
+ "posts": [
+  {
+   "id": "w5-01",
+   "date": "2026-12-09",
+   "theme": "who-lived-here-before-you",
+   "video": "w5-01_before_v1.mp4",
+   "end": "end_card",
+   "hook_mode": "open_loop",
+   "caption_style": "specificity",
+   "hook_drafts": {
+    "tension": [
+     "Who cried in this room before you?",
+     "What happened here before you moved in?",
+     "Who slept by this window last year?"
+    ],
+    "counterintuitive": [
+     "Is your new flat really new?",
+     "Is your room older than your memories?",
+     "Are you the first one here? Never."
+    ],
+    "feeling": [
+     "Ever felt a room was full when it was empty?",
+     "Ever wondered who stood at your window?",
+     "Ever moved in and felt like a guest?"
+    ],
+    "open_loop": [
+     "Who lived here before you?",
+     "What did the last tenant leave behind?",
+     "What does your window remember?"
+    ]
+   },
+   "winner": "Who lived here before you?",
+   "screens": [
+    [
+     "Who lived here",
+     "before you?"
+    ],
+    [
+     "Same window.",
+     "Same 3 a.m. light."
+    ],
+    [
+     "Leave a voice",
+     "for whoever's next."
+    ]
+   ],
+   "shots": [
+    [
+     {
+      "clip": "ar_reflection",
+      "from": 1.0,
+      "dur": 1.8,
+      "speed": 1.0
+     },
+     {
+      "clip": "ar_portals",
+      "from": 0.0,
+      "dur": 1.2,
+      "speed": 0.9
+     }
+    ],
+    [
+     {
+      "clip": "ar_reflection",
+      "from": 5.6,
+      "dur": 2.6,
+      "speed": 0.9
+     }
+    ],
+    [
+     {
+      "clip": "ai_finger_record",
+      "from": 0.0,
+      "dur": 0.55,
+      "speed": 1.0
+     },
+     {
+      "clip": "ar_voicecard",
+      "from": 0.4,
+      "dur": 2.05,
+      "speed": 1.0
+     }
+    ]
+   ],
+   "retention_notes": "v0 screen 2 'echoes are voice notes pinned to places' = definition, swipe point at ~3s -> replaced by 'Same window. Same 3 a.m. light.' which deepens the hook with a concrete picture (audit #1: frame shows the window it names). v0 had a 4th screen on visibility options: cut, moved to caption. Payoff (what you can do) is the last text screen. Frame 0 = the real AR room with a golden portal by the window, matching 'here'.",
+   "caption_versions": {
+    "specificity": "Who lived here before you?\n\nSomeone stood at this exact window at 3 a.m. and you'll never know what they were thinking. On echoes you can leave a voice note pinned to the spot where you record it, and choose who hears it: everyone, friends, specific people or only you.\n\nWould you want to hear the last tenant? Yes or no.",
+    "simplicity": "Who lived here before you?\n\nRooms don't remember. Voices can. Leave one on echoes, right where you are.\n\nWould you want to hear the last tenant? Yes or no.",
+    "pov": "Who lived here before you?\n\nWe think every home should come with one voice note from the people who loved it first. On echoes, a voice stays at the spot where it was said.\n\nWould you want to hear the last tenant? Yes or no."
+   },
+   "hashtags": {
+    "instagram": [
+     "#echoes",
+     "#newhome",
+     "#movingin",
+     "#voicenotes",
+     "#leaveyourmark"
+    ],
+    "tiktok": [
+     "#echoes",
+     "#movingin",
+     "#newapartment",
+     "#leaveyourmark"
+    ],
+    "facebook": [
+     "#echoes",
+     "#newhome"
+    ]
+   },
+   "caption": "Who lived here before you?\n\nSomeone stood at this exact window at 3 a.m. and you'll never know what they were thinking. On echoes you can leave a voice note pinned to the spot where you record it, and choose who hears it: everyone, friends, specific people or only you.\n\nWould you want to hear the last tenant? Yes or no.",
+   "renderer": "render2.py"
+  },
+  {
+   "id": "w5-02",
+   "date": "2026-12-10",
+   "theme": "voice-left-for-one-specific-person",
+   "video": "w5-02_smile_v1.mp4",
+   "end": "end_card_b",
+   "hook_mode": "counterintuitive",
+   "caption_style": "simplicity",
+   "hook_drafts": {
+    "tension": [
+     "Who is she listening to?",
+     "Why did she stop in the rain?",
+     "What did she just hear?"
+    ],
+    "counterintuitive": [
+     "Why is she smiling at an empty street?",
+     "Why is an empty street the best gift?",
+     "Can a street keep a secret for one person?"
+    ],
+    "feeling": [
+     "Ever got a message that made you stop walking?",
+     "Ever smiled at your phone in the rain?",
+     "Ever felt someone thought of you right here?"
+    ],
+    "open_loop": [
+     "What's waiting for her on this corner?",
+     "Who left this here, and for whom?",
+     "What will she hear 10 steps from now?"
+    ]
+   },
+   "winner": "Why is she smiling at an empty street?",
+   "screens": [
+    [
+     "Why is she smiling",
+     "at an empty street?"
+    ],
+    [
+     "It isn't empty.",
+     "Someone left her",
+     "a voice."
+    ],
+    [
+     "Only she can hear it.",
+     "Right there."
+    ]
+   ],
+   "shots": [
+    [
+     {
+      "clip": "ai_woman_smile",
+      "from": 0.0,
+      "dur": 1.6,
+      "speed": 1.0
+     },
+     {
+      "clip": "ai_beanie_raise",
+      "from": 5.4,
+      "dur": 1.4,
+      "speed": 1.0
+     }
+    ],
+    [
+     {
+      "clip": "ai_beanie_raise",
+      "from": 1.2,
+      "dur": 1.4,
+      "speed": 1.0
+     },
+     {
+      "clip": "ai_orb_pavement",
+      "from": 0.0,
+      "dur": 1.2,
+      "speed": 1.0
+     }
+    ],
+    [
+     {
+      "clip": "ar_voicecard",
+      "from": 0.0,
+      "dur": 1.4,
+      "speed": 1.0
+     },
+     {
+      "clip": "ai_woman_listen",
+      "from": 2.2,
+      "dur": 1.2,
+      "speed": 1.0
+     }
+    ]
+   ],
+   "retention_notes": "Hook is a visible contradiction (smile + 'empty street') shown on frame 0 — the pattern of the best IG post (w4-05, 45.6% view rate). v0 screen 2 explained 'echoes lets you leave voice notes at places' -> replaced by the direct answer to the paradox ('It isn't empty. Someone left her a voice.'), which opens a second loop (who? what?). Payoff on screen 3: the private voice card ('Only she can hear it'). Cut v0 screen 'Like a letter, but in a place' — slowed the turn.",
+   "caption_versions": {
+    "specificity": "Why is she smiling at an empty street?\n\nSomeone recorded a voice note on this corner and set it so only she can hear it. On echoes you choose who hears each echo: everyone, friends, specific people or only you.\n\nWho would you leave one for? Just the initial.",
+    "simplicity": "Why is she smiling at an empty street?\n\nIt isn't empty. Someone left her a voice there. Only she can hear it.\n\nWho would you leave one for? Just the initial.",
+    "pov": "Why is she smiling at an empty street?\n\nWe think the best messages aren't sent, they're left somewhere for one person to find. That's what echoes is for.\n\nWho would you leave one for? Just the initial."
+   },
+   "hashtags": {
+    "instagram": [
+     "#echoes",
+     "#voicenote",
+     "#somethingsweet",
+     "#citynights",
+     "#leaveyourmark"
+    ],
+    "tiktok": [
+     "#echoes",
+     "#voicenote",
+     "#cutemessage",
+     "#leaveyourmark"
+    ],
+    "facebook": [
+     "#echoes",
+     "#voicenote"
+    ]
+   },
+   "caption": "Why is she smiling at an empty street?\n\nIt isn't empty. Someone left her a voice there. Only she can hear it.\n\nWho would you leave one for? Just the initial.",
+   "renderer": "render2.py"
+  },
+  {
+   "id": "w5-03",
+   "date": "2026-12-11",
+   "theme": "series-if-this-place-could-talk-railing-ep2",
+   "video": "w5-03_railing_v1.mp4",
+   "end": "end_card",
+   "hook_mode": "tension",
+   "caption_style": "specificity",
+   "hook_drafts": {
+    "tension": [
+     "Who waited at this railing all night?",
+     "Who never showed up at this railing?",
+     "What did he almost say here?"
+    ],
+    "counterintuitive": [
+     "Does this railing know more than you?",
+     "Is the river the best listener in town?",
+     "Is this the most romantic spot in the city?"
+    ],
+    "feeling": [
+     "Ever waited for someone who didn't come?",
+     "Ever said yes by the water?",
+     "Ever had a spot that was only yours?"
+    ],
+    "open_loop": [
+     "What did this railing hear last night?",
+     "What happened at this railing at midnight?",
+     "How did this proposal end?"
+    ]
+   },
+   "winner": "Who waited at this railing all night?",
+   "screens": [
+    [
+     "Who waited at this",
+     "railing all night?"
+    ],
+    [
+     "It heard the proposal.",
+     "And the answer."
+    ],
+    [
+     "Places can talk now.",
+     "Ep. 2: the railing"
+    ]
+   ],
+   "shots": [
+    [
+     {
+      "clip": "ai_waterfront",
+      "from": 0.0,
+      "dur": 2.0,
+      "speed": 1.0
+     },
+     {
+      "still": "portal_waterfront",
+      "dur": 1.0,
+      "zoom": [
+       1.0,
+       1.08
+      ],
+      "pan": [
+       0,
+       -15
+      ]
+     }
+    ],
+    [
+     {
+      "still": "portal_waterfront",
+      "dur": 1.4,
+      "zoom": [
+       1.12,
+       1.2
+      ],
+      "pan": [
+       10,
+       20
+      ]
+     },
+     {
+      "clip": "ar_voicecard",
+      "from": 1.5,
+      "dur": 1.2,
+      "speed": 1.0
+     }
+    ],
+    [
+     {
+      "clip": "ar_reflection",
+      "from": 8.0,
+      "dur": 1.65,
+      "speed": 1.0
+     },
+     {
+      "clip": "promo_hands",
+      "from": 0.0,
+      "dur": 0.95,
+      "speed": 1.0
+     }
+    ]
+   ],
+   "retention_notes": "Ep. 1 (alley) was the weakest IG post of week 4 (10% view rate): its hook named something you couldn't see ('confess'). Ep. 2 opens on the railing itself with a man at it (frame 0 = the object of the question) and uses tension, not an abstract verb. Screen 2 escalates (proposal -> 'and the answer', a loop the viewer can't close). v0 screen 3 'On echoes a voice stays where it was said' moved to caption; last screen is the series line so the format is recognisable on screen, not only in the caption.",
+   "caption_versions": {
+    "specificity": "Who waited at this railing all night?\n\nIt heard the proposal. It heard the answer. Episode 2 of “If this place could talk”: a waterfront railing. On echoes a voice note stays pinned to the exact spot where it was recorded, and anyone you allow can hear it there.\n\nWhat was the answer? Yes or no — guess below. New place every Friday.",
+    "simplicity": "Who waited at this railing all night?\n\nIf this place could talk, episode 2. On echoes, it can.\n\nYes or no — what was the answer? New place every Friday.",
+    "pov": "Who waited at this railing all night?\n\nWe think the places that saw your biggest moments should get to keep a bit of them. Episode 2 of “If this place could talk”.\n\nYes or no — what was the answer? New place every Friday."
+   },
+   "hashtags": {
+    "instagram": [
+     "#echoes",
+     "#ifthisplacecouldtalk",
+     "#proposal",
+     "#waterfront",
+     "#leaveyourmark"
+    ],
+    "tiktok": [
+     "#echoes",
+     "#ifthisplacecouldtalk",
+     "#proposal",
+     "#leaveyourmark"
+    ],
+    "facebook": [
+     "#echoes",
+     "#ifthisplacecouldtalk"
+    ]
+   },
+   "caption": "Who waited at this railing all night?\n\nIt heard the proposal. It heard the answer. Episode 2 of “If this place could talk”: a waterfront railing. On echoes a voice note stays pinned to the exact spot where it was recorded, and anyone you allow can hear it there.\n\nWhat was the answer? Yes or no — guess below. New place every Friday.",
+   "renderer": "render2.py"
+  },
+  {
+   "id": "w5-04",
+   "date": "2026-12-12",
+   "theme": "grandparents-where-they-met",
+   "video": "w5-04_grandparents_v1.mp4",
+   "end": "end_card_b",
+   "hook_mode": "feeling",
+   "caption_style": "simplicity",
+   "hook_drafts": {
+    "tension": [
+     "What if you never ask them?",
+     "How long until that story is gone?",
+     "Who will tell it when they can't?"
+    ],
+    "counterintuitive": [
+     "Is their best story in a photo album? No.",
+     "Do old love stories belong in places?",
+     "Is a voice worth more than a photo?"
+    ],
+    "feeling": [
+     "Where did your grandparents meet?",
+     "Ever wished you'd recorded grandma?",
+     "Ever heard them laugh about how it started?"
+    ],
+    "open_loop": [
+     "Which corner started your whole family?",
+     "What did he say to her that day?",
+     "Where did it all begin for them?"
+    ]
+   },
+   "winner": "Where did your grandparents meet?",
+   "screens": [
+    [
+     "Where did your",
+     "grandparents meet?"
+    ],
+    [
+     "Do you know",
+     "the exact corner?"
+    ],
+    [
+     "Ask them to tell it",
+     "right there."
+    ]
+   ],
+   "shots": [
+    [
+     {
+      "clip": "ai_couple_bubble",
+      "from": 0.5,
+      "dur": 3.0,
+      "speed": 1.0
+     }
+    ],
+    [
+     {
+      "clip": "ai_couple_bubble",
+      "from": 4.2,
+      "dur": 1.4,
+      "speed": 1.0
+     },
+     {
+      "still": "map_2d",
+      "dur": 1.2,
+      "zoom": [
+       1.18,
+       1.05
+      ],
+      "pan": [
+       0,
+       20
+      ]
+     }
+    ],
+    [
+     {
+      "clip": "ai_finger_record",
+      "from": 0.0,
+      "dur": 0.55,
+      "speed": 1.0
+     },
+     {
+      "clip": "ar_voicecard",
+      "from": 0.7,
+      "dur": 2.05,
+      "speed": 1.0
+     }
+    ]
+   ],
+   "retention_notes": "Frame 0 = an older couple under an umbrella outside a café (the subject of the question). v0 screen 2 'Their story fits in a voice note' was the app talking -> replaced by 'Do you know the exact corner?', a second question most viewers can't answer, which pulls them to the payoff. Payoff = an action for the holidays ('Ask them to tell it right there'), the app shown only as the record button + voice card. Pink-tinted clip used once this week only.",
+   "caption_versions": {
+    "specificity": "Where did your grandparents meet?\n\nNot the city — the exact corner. This holiday, take them there and ask them to tell it. Record it on echoes and the voice note stays pinned to that spot; set it to family only.\n\nDo you know where yours met? Yes or no.",
+    "simplicity": "Where did your grandparents meet?\n\nAsk them to tell the story where it happened. Leave it there on echoes.\n\nDo you know where yours met? Yes or no.",
+    "pov": "Where did your grandparents meet?\n\nMost families lose that story with the people who lived it. We think it belongs at the place, in their voice.\n\nDo you know where yours met? Yes or no."
+   },
+   "hashtags": {
+    "instagram": [
+     "#echoes",
+     "#grandparents",
+     "#lovestory",
+     "#familystories",
+     "#leaveyourmark"
+    ],
+    "tiktok": [
+     "#echoes",
+     "#grandparents",
+     "#lovestory",
+     "#leaveyourmark"
+    ],
+    "facebook": [
+     "#echoes",
+     "#grandparents"
+    ]
+   },
+   "caption": "Where did your grandparents meet?\n\nAsk them to tell the story where it happened. Leave it there on echoes.\n\nDo you know where yours met? Yes or no.",
+   "renderer": "render2.py"
+  },
+  {
+   "id": "w5-05",
+   "date": "2026-12-13",
+   "theme": "away-for-christmas-voice-at-home",
+   "video": "w5-05_home_v1.mp4",
+   "end": "end_card",
+   "hook_mode": "feeling",
+   "caption_style": "specificity",
+   "hook_drafts": {
+    "tension": [
+     "What will the house sound like without you?",
+     "Who sets one less plate this year?",
+     "Who's going to miss your voice on the 25th?"
+    ],
+    "counterintuitive": [
+     "Is a call the worst way to be home?",
+     "Can you be home without going home?",
+     "Is your voice more home than you are?"
+    ],
+    "feeling": [
+     "Who won't make it home this Christmas?",
+     "Ever spent Christmas on a video call?",
+     "Ever missed home more in December?"
+    ],
+    "open_loop": [
+     "What will mum find by the door?",
+     "What's waiting in the hallway this year?",
+     "What did you leave at home before the flight?"
+    ]
+   },
+   "winner": "Who won't make it home this Christmas?",
+   "screens": [
+    [
+     "Who won't make it",
+     "home this Christmas?"
+    ],
+    [
+     "Before you leave,",
+     "say it at home."
+    ],
+    [
+     "They'll hear it",
+     "right where you said it."
+    ]
+   ],
+   "shots": [
+    [
+     {
+      "clip": "ai_street_orb",
+      "from": 0.0,
+      "dur": 1.5,
+      "speed": 1.0
+     },
+     {
+      "clip": "ai_woman_listen",
+      "from": 0.0,
+      "dur": 1.5,
+      "speed": 1.0
+     }
+    ],
+    [
+     {
+      "clip": "ar_portals",
+      "from": 0.0,
+      "dur": 1.2,
+      "speed": 0.9
+     },
+     {
+      "clip": "ar_reflection",
+      "from": 2.6,
+      "dur": 1.4,
+      "speed": 1.0
+     }
+    ],
+    [
+     {
+      "clip": "ar_voicecard",
+      "from": 1.0,
+      "dur": 1.5,
+      "speed": 1.0
+     },
+     {
+      "clip": "ai_woman_smile",
+      "from": 0.3,
+      "dur": 1.1,
+      "speed": 1.0
+     }
+    ]
+   ],
+   "retention_notes": "Line 'won't make it' names an exact December feeling (feeling mode); frame 0 = someone alone on a night street. v0 screen 2 'Echoes lets you pin a voice note to a place' replaced by an instruction with a twist ('Before you leave, say it at home') — the viewer wonders how. Payoff on screen 3. Cut v0 screen 'Like leaving a note on the fridge' (filler).",
+   "caption_versions": {
+    "specificity": "Who won't make it home this Christmas?\n\nBefore you go, record a voice note at home — in the kitchen, by the door. On echoes it stays pinned to that spot, and you can set it so only your family can hear it. With Echoes nearby on, their phone lets them know when they pass it.\n\nHome or away this Christmas? One word.",
+    "simplicity": "Who won't make it home this Christmas?\n\nSay it at home before you leave. They'll hear it right there, on echoes.\n\nHome or away this Christmas? One word.",
+    "pov": "Who won't make it home this Christmas?\n\nA call ends. A voice left in the kitchen doesn't. We think that's what home should sound like when you're away.\n\nHome or away this Christmas? One word."
+   },
+   "hashtags": {
+    "instagram": [
+     "#echoes",
+     "#christmasaway",
+     "#homeforchristmas",
+     "#voicenote",
+     "#leaveyourmark"
+    ],
+    "tiktok": [
+     "#echoes",
+     "#christmas",
+     "#homesick",
+     "#leaveyourmark"
+    ],
+    "facebook": [
+     "#echoes",
+     "#christmas"
+    ]
+   },
+   "caption": "Who won't make it home this Christmas?\n\nBefore you go, record a voice note at home — in the kitchen, by the door. On echoes it stays pinned to that spot, and you can set it so only your family can hear it. With Echoes nearby on, their phone lets them know when they pass it.\n\nHome or away this Christmas? One word.",
+   "renderer": "render2.py"
+  },
+  {
+   "id": "w5-06",
+   "date": "2026-12-14",
+   "theme": "note-to-future-self-next-december",
+   "video": "w5-06_nextyear_v1.mp4",
+   "end": "end_card_b",
+   "hook_mode": "open_loop",
+   "caption_style": "simplicity",
+   "hook_drafts": {
+    "tension": [
+     "Will you still feel this way in a year?",
+     "What if you forget who you are right now?",
+     "Who will you be next December?"
+    ],
+    "counterintuitive": [
+     "Is your best advice from yourself?",
+     "Is the future you the best listener?",
+     "Why talk to yourself? Because it works."
+    ],
+    "feeling": [
+     "Ever wished you could tell past you something?",
+     "Ever read an old note and cried?",
+     "Ever missed who you were a year ago?"
+    ],
+    "open_loop": [
+     "What will you hear here next December?",
+     "What's waiting for you here in a year?",
+     "What did you tell yourself on this spot?"
+    ]
+   },
+   "winner": "What will you hear here next December?",
+   "screens": [
+    [
+     "What will you hear",
+     "here next December?"
+    ],
+    [
+     "Say it today.",
+     "Only you can hear it."
+    ],
+    [
+     "Come back next year.",
+     "Press play."
+    ]
+   ],
+   "shots": [
+    [
+     {
+      "still": "portal_promenade",
+      "dur": 1.6,
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "pan": [
+       0,
+       -20
+      ]
+     },
+     {
+      "clip": "ai_city_grid",
+      "from": 3.0,
+      "dur": 1.4,
+      "speed": 1.0
+     }
+    ],
+    [
+     {
+      "clip": "ai_finger_record",
+      "from": 0.0,
+      "dur": 0.55,
+      "speed": 1.0
+     },
+     {
+      "clip": "ar_voicecard",
+      "from": 0.0,
+      "dur": 2.05,
+      "speed": 1.0
+     }
+    ],
+    [
+     {
+      "still": "map_3d",
+      "dur": 1.3,
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "pan": [
+       0,
+       15
+      ]
+     },
+     {
+      "clip": "ai_beanie_raise",
+      "from": 2.6,
+      "dur": 1.3,
+      "speed": 1.0
+     }
+    ]
+   ],
+   "retention_notes": "Open loop the viewer can only close by acting. Frame 0 = the golden portal over a promenade (a place showing another time). v0 had 'Record a voice note on echoes' on screen 2 — swapped for 'Only you can hear it', which adds intimacy and matches the Private tag on the real voice card. Payoff = the ritual (come back, press play). Nothing promised about how long echoes last.",
+   "caption_versions": {
+    "specificity": "What will you hear here next December?\n\nRecord a voice note to yourself at a place that matters this year — set it to only you. It stays pinned to that spot on echoes. Come back next December and press play.\n\nOne word you'd tell yourself today?",
+    "simplicity": "What will you hear here next December?\n\nSay it today. Only you can hear it. Come back next year.\n\nOne word you'd tell yourself today?",
+    "pov": "What will you hear here next December?\n\nJournals stay in a drawer. We think a message to yourself belongs at the place where you meant it.\n\nOne word you'd tell yourself today?"
+   },
+   "hashtags": {
+    "instagram": [
+     "#echoes",
+     "#futureself",
+     "#newyear",
+     "#selfreflection",
+     "#leaveyourmark"
+    ],
+    "tiktok": [
+     "#echoes",
+     "#futureself",
+     "#newyearsresolution",
+     "#leaveyourmark"
+    ],
+    "facebook": [
+     "#echoes",
+     "#futureself"
+    ]
+   },
+   "caption": "What will you hear here next December?\n\nSay it today. Only you can hear it. Come back next year.\n\nOne word you'd tell yourself today?",
+   "renderer": "render2.py"
+  },
+  {
+   "id": "w5-07",
+   "date": "2026-12-15",
+   "theme": "carving-names-into-trees-vs-voice",
+   "video": "w5-07_tree_v1.mp4",
+   "end": "end_card",
+   "hook_mode": "counterintuitive",
+   "caption_style": "pov",
+   "hook_drafts": {
+    "tension": [
+     "Who carved this heart, and did they last?",
+     "What happened to J + M?",
+     "Why would you cut a tree for love?"
+    ],
+    "counterintuitive": [
+     "Why do we still carve names into trees?",
+     "Is a carved heart the oldest social post?",
+     "Is graffiti just a voice note without sound?"
+    ],
+    "feeling": [
+     "Ever found your initials somewhere years later?",
+     "Ever wanted proof you were there?",
+     "Ever wished a place remembered you?"
+    ],
+    "open_loop": [
+     "What's the story behind this carving?",
+     "Who were the two names on this tree?",
+     "What would this tree say about you?"
+    ]
+   },
+   "winner": "Why do we still carve names into trees?",
+   "screens": [
+    [
+     "Why do we still carve",
+     "names into trees?"
+    ],
+    [
+     "We want proof",
+     "we were here."
+    ],
+    [
+     "Leave your voice.",
+     "Not a scar."
+    ]
+   ],
+   "shots": [
+    [
+     {
+      "clip": "ai_forest_wave",
+      "from": 4.8,
+      "dur": 3.0,
+      "speed": 1.0
+     }
+    ],
+    [
+     {
+      "clip": "ai_forest_wave",
+      "from": 1.2,
+      "dur": 1.4,
+      "speed": 1.0
+     },
+     {
+      "clip": "ai_orb_pavement",
+      "from": 0.3,
+      "dur": 1.2,
+      "speed": 1.0
+     }
+    ],
+    [
+     {
+      "clip": "ai_finger_record",
+      "from": 0.0,
+      "dur": 0.55,
+      "speed": 1.0
+     },
+     {
+      "clip": "ai_bench_ui",
+      "from": 0.0,
+      "dur": 2.05,
+      "speed": 1.0
+     }
+    ]
+   ],
+   "retention_notes": "Counterintuitive question about an old human habit; frame 0 = a giant snowy tree. v0 screen 2 'There's a kinder way' = setup without content -> replaced by the reason ('We want proof we were here'), which every viewer recognises and nods at. Payoff is a sharp contrast line ('Leave your voice. Not a scar.') right before the end card (brand line 'leave your mark' closes it).",
+   "caption_versions": {
+    "specificity": "Why do we still carve names into trees?\n\nBecause we want proof we were here. On echoes that proof is your voice, pinned to the exact spot where you said it — the tree stays untouched.\n\nCarved your initials somewhere? Yes or no.",
+    "simplicity": "Why do we still carve names into trees?\n\nWe want proof we were here. Leave your voice instead.\n\nCarved your initials somewhere? Yes or no.",
+    "pov": "Why do we still carve names into trees?\n\nBecause leaving a mark is human. Cutting a tree to do it isn't necessary anymore. Leave your voice at the spot instead — on echoes it stays right where you said it.\n\nCarved your initials somewhere? Yes or no."
+   },
+   "hashtags": {
+    "instagram": [
+     "#echoes",
+     "#leaveyourmark",
+     "#initials",
+     "#nature",
+     "#voicenotes"
+    ],
+    "tiktok": [
+     "#echoes",
+     "#leaveyourmark",
+     "#initials",
+     "#nature"
+    ],
+    "facebook": [
+     "#echoes",
+     "#leaveyourmark"
+    ]
+   },
+   "caption": "Why do we still carve names into trees?\n\nBecause leaving a mark is human. Cutting a tree to do it isn't necessary anymore. Leave your voice at the spot instead — on echoes it stays right where you said it.\n\nCarved your initials somewhere? Yes or no.",
+   "renderer": "render2.py"
+  }
+ ]
+}
