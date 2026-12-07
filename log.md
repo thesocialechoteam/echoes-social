@@ -121,3 +121,44 @@ Scheduled 2026-11-30 11:36–11:38 (Metricool brand 7851174), all status PENDING
 
 Mode mix: open loop 2, counterintuitive 2, feeling 2, tension 1. Styles: POV 3, specificity 2, simplicity 2. All hooks 2 lines.
 Footage note: still no new recordings — the same 21 assets for the fourth week (map_2d, ar_voicecard, ar_reflection, ai_phone_map, ai_finger_record in most videos). Asked George again for new screen recordings.
+
+
+## Week 5 (2026-12-09 → 2026-12-15)
+
+### Results feeding this week (Metricool, pulled 2026-12-07 ~11:20)
+Week 4 published normally (Metricool limit reset in December): 12-02 → 12-07 10:00 all PUBLISHED; 12-07 FB/TikTok and 12-08 still pending.
+
+| Post | Hook mode | Caption style | IG views / reach / avg watch / 3s-view rate | FB views | TikTok views |
+|---|---|---|---|---|---|
+| w4-01 "How many voices are around you now?" | open loop | specificity | 10 / 7 / 2.6s / 28.6% | 231 | **1518** |
+| w4-02 "Would you trust a voice over 5 stars?" | counterintuitive | POV | 9 / 7 / **5.6s** / 42.9% | 200 | 630 |
+| w4-03 "What would this alley confess?" (series ep. 1) | open loop | POV | 12 / 9 / 2.0s / **10.0%** | **3** | 667 |
+| w4-04 "Does your group chat remember that night?" | tension | simplicity | 49 / 44 / 3.1s / 36.4% | 15 | 655 (1 like) |
+| w4-05 "Why does this street look like July?" | counterintuitive | specificity | **92 / 79 / 4.2s / 45.6%** (1 like) | 190 (1 like) | 470 (1 like) |
+
+Totals: ~4.9k views, 4 likes, 0 comments, 0 saves, 0 shares. Followers: Instagram 12 (0 gained / 0 lost), TikTok 53 (0 new). TikTok again gave the first post after the gap a push (1518), then the ~650 baseline.
+By mode: counterintuitive best on IG (avg 44% view rate), open loop worst (19%). By style: specificity and simplicity carried IG reach (79, 44); both POV captions had the two lowest reaches.
+
+### Growth audit (Method A) — week 5
+1. **The question names something the first frame doesn't show.** w4-05's hook ("this street looks like July") was answered by the picture at frame 0 (a summer portal on a night street) → 45.6% held past 3s, the best IG post ever. w4-03 ("What would this alley confess?") asked about an invisible verb over a generic shot → 10%, 3 FB views. Fix: every hook this week names the thing that is on screen at frame 0 (the window, the smiling woman on an empty street, the railing, the old couple, the tree) and 2 of 7 use a visible paradox.
+2. **Comment prompts cost effort → 0 comments on 40 published posts.** "Guess a number", "five-word tip", "name the place" need thought or disclosure. Fix: every caption ends with a binary or one-word prompt answerable in one tap (Yes or no; Home or away; just the initial).
+3. **The series is only in the caption, so nothing says "there's more" → 0 follows.** Ep. 1 was the weakest post on every network and no viewer could tell it was a series from the video. Fix: ep. 2 shows the series line on the last text screen ("Places can talk now. / Ep. 2: the railing"), opens on the place itself, and the caption says "New place every Friday"; POV captions cut to 1 of 7 (they had the lowest reach).
+
+Facts: thesocialecho.app could not be fetched this run either (permission prompt unanswered in the unattended run), so week 5 uses only facts verified on 2026-11-16: voice notes pinned to the spot where recorded; visibility everyone / friends / specific people / only you; Echoes nearby notification; free on iPhone & Android. Nothing on roadmap, dates, how long echoes last, token.
+
+12 hook drafts per post (4 modes × 3), 3 caption versions and retention notes are in week5_posts.json. All videos 10.7s (hook + 2 screens + end card); all mix AI + real footage → AI label on IG + TikTok. Videos: commit 99c9dd4. New angles: previous tenants, a voice left for one person, series ep. 2 (railing), grandparents, away for Christmas, note to future self, carving names into trees.
+
+Scheduled 2026-12-07 11:34–11:36 (Metricool brand 7851174), all status PENDING:
+
+| Date | Post (hook) | Hook mode | Caption style | Instagram Reel 10:00 | Facebook Reel 12:00 | TikTok 18:00 |
+|---|---|---|---|---|---|---|
+| Wed 12-09 | w5-01 "Who lived here before you?" | open loop | specificity | 457436830 | 457437186 | 457437209 |
+| Thu 12-10 | w5-02 "Why is she smiling at an empty street?" | counterintuitive | simplicity | 457437232 | 457437250 | 457437267 |
+| Fri 12-11 | w5-03 "Who waited at this railing all night?" (series ep. 2) | tension | specificity | 457437682 | 457437704 | 457437720 |
+| Sat 12-12 | w5-04 "Where did your grandparents meet?" | feeling | simplicity | 457437768 | 457437794 | 457437822 |
+| Sun 12-13 | w5-05 "Who won't make it home this Christmas?" | feeling | specificity | 457438259 | 457438274 | 457438292 |
+| Mon 12-14 | w5-06 "What will you hear here next December?" | open loop | simplicity | 457438320 | 457438331 | 457438355 |
+| Tue 12-15 | w5-07 "Why do we still carve names into trees?" | counterintuitive | POV | 457438608 | 457438631 | 457438653 |
+
+Mode mix: open loop 2, counterintuitive 2, feeling 2, tension 1. Styles: specificity 3, simplicity 3, POV 1. All hooks 2 lines.
+Footage note: fifth week on the same 21 assets (ar_voicecard in 6 of 7, ai_finger_record in 4, forest hook for the third time). Asked George again for new screen recordings.
