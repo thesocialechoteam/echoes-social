@@ -162,3 +162,48 @@ Scheduled 2026-12-07 11:34–11:36 (Metricool brand 7851174), all status PENDING
 
 Mode mix: open loop 2, counterintuitive 2, feeling 2, tension 1. Styles: specificity 3, simplicity 3, POV 1. All hooks 2 lines.
 Footage note: fifth week on the same 21 assets (ar_voicecard in 6 of 7, ai_finger_record in 4, forest hook for the third time). Asked George again for new screen recordings.
+
+
+## Week 6 (2026-12-16 → 2026-12-22)
+
+### Results feeding this week (Metricool, pulled 2026-12-14 ~11:30)
+**Week 5 never aired.** Every post from 2026-12-08 18:00 (w4-07 TikTok) through 2026-12-14 10:00 is status ERROR in Metricool: "You have reached your Metricool account limit." (17 posts). The 12-14 FB/TikTok and 12-15 ×3 w5 posts are still PENDING and will hit the same limit. The account published exactly 20 posts in December (12-02 10:00 → 12-08 12:00), the same count as in November before the errors started → the plan allows **20 published posts per calendar month**; our plan needs ~90.
+
+Final week-4 numbers (no data at all for week 5):
+
+| Post | Hook mode | Caption style | IG views / reach / avg watch / 3s-view rate | FB views | TikTok views |
+|---|---|---|---|---|---|
+| w4-01 "How many voices are around you now?" | open loop | specificity | 10 / 7 / 2.6s / 28.6% | 231 (1 like) | **1518** (1 like) |
+| w4-02 "Would you trust a voice over 5 stars?" | counterintuitive | POV | 9 / 7 / 5.6s / 42.9% | 202 | 630 |
+| w4-03 "What would this alley confess?" (ep. 1) | open loop | POV | 12 / 9 / 2.0s / 10.0% | 3 | 667 |
+| w4-04 "Does your group chat remember that night?" | tension | simplicity | 49 / 44 / 3.1s / 36.4% | 16 | 657 (1 like) |
+| w4-05 "Why does this street look like July?" | counterintuitive | specificity | 111 / 93 / 4.3s / 44.7% (1 like) | 196 (1 like) | 639 (2 likes) |
+| w4-06 "Who did you see the first snow with?" | feeling | simplicity | **116 / 100** / 3.6s / 41.0% | 226 (2 likes) | 608 (3 likes) |
+| w4-07 "Where did your year actually happen?" | feeling | POV | 8 / 6 / 5.3s / 33.3% | 23 | not published (limit) |
+
+Totals week 4: ~5.9k views, 13 likes, 0 comments, 0 saves, 0 shares. Followers: Instagram 12 (0 gained / 0 lost), TikTok 53 (0 new) — flat for 5 weeks.
+By caption style (IG reach): specificity 7 / 93, simplicity 44 / 100, **POV 7 / 9 / 6 — all three POV captions are the three lowest reaches**. By hook mode: the two hooks whose picture is a visible seasonal moment (July street in December, first snow) reached 93–100; everything else 6–44. TikTok: launch post 1518, then 608–667 whatever the hook.
+
+### Growth audit (Method A) — week 6
+1. **The account goes dark ~10 days every month: Metricool stops publishing after 20 posts.** In both November and December the 21st post onwards failed; week 2 and week 5 never aired, so every month restarts from zero and the algorithm never sees a consistent account. Fix: George upgrades the Metricool plan (or tells us to cut to 20 posts/month, e.g. IG + TikTok only on 3 days a week). This week is scheduled in full so it publishes the moment the limit is lifted; without an upgrade it will error like week 5 until January.
+2. **Reach follows the picture at frame 0, not the idea.** Only the two hooks you could *see* (a July street in winter, first snow) broke 90 reach on IG; abstract hooks ("confess", "your year", "5 stars") stayed under 10 — and those were the POV captions, so POV's low reach is confounded with weak hooks. Fix: every week-6 hook names what frame 0 shows (an orb on the pavement, a gold city, the promenade portal, the window at night, a bench with a voice card); POV kept to 1 post (w6-02) on the strongest visual hook as a clean test of the caption style.
+3. **Nothing inside the video says "there's more tomorrow" → 0 follows from 34 published posts.** Every video is a standalone ad ending on the download card. Fix: week 6 is a chain — the last text screen of Wed–Mon names tomorrow's post ("Tomorrow: your city.", "Tomorrow: Episode 2", "Next: longest night"…), Friday is series Ep. 2 with the series name on screen (ep. 2 railing never aired, so the promenade is Ep. 2), and Monday rides a real date (21 Dec, winter solstice). Comment prompts stay binary / one word (untested: w5 never aired).
+
+Facts: thesocialecho.app could not be fetched again (fetch permission prompt unanswered in the unattended run; web search returned no copy of the site), so week 6 uses only facts verified on 2026-11-16: voice notes pinned to the spot where recorded, Reflections (short AR videos at the spot), visibility everyone / friends / specific people / only you, Echoes nearby notification, free to leave / listen / comment / message, free on iPhone & Android. Nothing on roadmap, dates, token.
+
+12 hook drafts per post (4 modes × 3), 3 caption versions and retention notes are in week6_posts.json. All videos 10.7s; all mix AI + real footage → AI label on IG + TikTok. Videos: commit 98f198b. New angles: things you walk past daily, the gold city map, series ep. 2 promenade, your old street (holiday homecoming), a place as a Christmas gift, the longest night (solstice), replying to a voice on a bench.
+
+Scheduled 2026-12-14 11:35–11:37 (Metricool brand 7851174), all status PENDING — **will only publish if the Metricool limit is raised**:
+
+| Date | Post (hook) | Hook mode | Caption style | Instagram Reel 10:00 | Facebook Reel 12:00 | TikTok 18:00 |
+|---|---|---|---|---|---|---|
+| Wed 12-16 | w6-01 "Did you walk past this today?" | open loop | specificity | 467354062 | 467354542 | 467354574 |
+| Thu 12-17 | w6-02 "Why does this city glow gold at night?" | counterintuitive | POV | 467354615 | 467354645 | 467354677 |
+| Fri 12-18 | w6-03 "Who said goodbye on this promenade?" (series ep. 2) | tension | specificity | 467355200 | 467355227 | 467355246 |
+| Sat 12-19 | w6-04 "Who still lives on your old street?" | feeling | simplicity | 467355276 | 467355293 | 467355316 |
+| Sun 12-20 | w6-05 "Can a place be a Christmas gift?" | counterintuitive | specificity | 467356032 | 467356060 | 467356084 |
+| Mon 12-21 | w6-06 "Who's still awake on the longest night?" | feeling | simplicity | 467356140 | 467356166 | 467356203 |
+| Tue 12-22 | w6-07 "Can you talk back to a park bench?" | counterintuitive | simplicity | 467356240 | 467356259 | 467356282 |
+
+Mode mix: counterintuitive 3, feeling 2, open loop 1, tension 1. Styles: specificity 3, simplicity 3, POV 1. All hooks 2 lines.
+Footage note: sixth week on the same 21 assets (ar_voicecard in 6 of 7 again, map_2d in 3, ai_woman_listen in 3). Asked George again for new screen recordings.
