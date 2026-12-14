@@ -1,0 +1,849 @@
+{
+ "week": "2026-12-16 to 2026-12-22",
+ "language": "en",
+ "audience": "global",
+ "links": {
+  "site": "https://thesocialecho.app",
+  "app_store": "https://apps.apple.com/us/app/echoes-leave-a-mark/id6769210424",
+  "google_play": "https://play.google.com/store/apps/details?id=com.echoes.thesocialecho",
+  "download": "https://thesocialecho.app/#get"
+ },
+ "cta": {
+  "instagram": "Free on iPhone & Android — link in bio: thesocialecho.app/#get",
+  "tiktok": "Free on iPhone & Android — link in bio: thesocialecho.app/#get",
+  "facebook": "Free on iPhone & Android: https://thesocialecho.app/#get"
+ },
+ "hook_rule": "First screen is a question hook, visible from frame 0; the caption's first line is the same question.",
+ "posts": [
+  {
+   "id": "w6-01",
+   "date": "2026-12-16",
+   "theme": "what-you-walk-past",
+   "video": "w6-01_walkpast_v1.mp4",
+   "end": "end_card",
+   "hook_mode": "open_loop",
+   "caption_style": "specificity",
+   "hook_drafts": {
+    "tension": [
+     "Did you step on a voice today?",
+     "What did you ignore on your way here?",
+     "Who was talking to you at the bus stop?"
+    ],
+    "counterintuitive": [
+     "Is your commute louder than you think?",
+     "Are empty pavements ever empty?",
+     "Why do people stop on this exact spot?"
+    ],
+    "feeling": [
+     "Ever felt someone was just here?",
+     "Ever passed a place and missed someone?",
+     "Ever walked the same street 1,000 times?"
+    ],
+    "open_loop": [
+     "Did you walk past this today?",
+     "What's on the corner you pass every day?",
+     "What did you miss on the way home?"
+    ]
+   },
+   "winner": "Did you walk past this today?",
+   "screens": [
+    [
+     "Did you walk past",
+     "this today?"
+    ],
+    [
+     "Someone left a voice",
+     "right on this spot."
+    ],
+    [
+     "Echoes nearby:",
+     "know when you pass one.",
+     "Tomorrow: your city."
+    ]
+   ],
+   "shots": [
+    [
+     {
+      "clip": "ai_orb_pavement",
+      "from": 0.0,
+      "dur": 1.6,
+      "speed": 1.0
+     },
+     {
+      "clip": "ai_street_orb",
+      "from": 0.4,
+      "dur": 1.4,
+      "speed": 1.0
+     }
+    ],
+    [
+     {
+      "still": "map_2d",
+      "dur": 1.2,
+      "zoom": [
+       1.05,
+       1.18
+      ],
+      "pan": [
+       0,
+       -20
+      ]
+     },
+     {
+      "clip": "ar_voicecard",
+      "from": 0.6,
+      "dur": 1.4,
+      "speed": 1.0
+     }
+    ],
+    [
+     {
+      "clip": "ai_woman_listen",
+      "from": 0.9,
+      "dur": 2.6,
+      "speed": 1.0
+     }
+    ]
+   ],
+   "retention_notes": "v0 screen 2 'echoes are voice notes pinned to places' = definition, swipe point ~3s -> 'Someone left a voice right on this spot.' answers 'this' with a person, keeps the loop open (who? what did they say?). v0 had a 4th screen on visibility: cut (caption). Payoff = the feature that makes you notice (Echoes nearby) + a tease for tomorrow so the video itself gives a reason to follow (audit #3). Frame 0 = the glowing orb on the pavement the hook points at (audit #2).",
+   "caption_versions": {
+    "specificity": "Did you walk past this today?\n\nSomeone stood on that exact square of pavement and left a voice note there. On echoes, voices stay pinned to the spot where they were recorded, and with Echoes nearby on, your phone lets you know when you pass one.\n\nDo you take the same route every day? Yes or no.",
+    "simplicity": "Did you walk past this today?\n\nThe street you walk every day might be talking. Echoes nearby tells you when.\n\nSame route every day? Yes or no.",
+    "pov": "Did you walk past this today?\n\nWe think the places you pass most know you best — they just never had a way to say it. On echoes, a voice stays where it was said.\n\nSame route every day? Yes or no."
+   },
+   "hashtags": {
+    "instagram": [
+     "#echoes",
+     "#commute",
+     "#citywalk",
+     "#voicenotes",
+     "#leaveyourmark"
+    ],
+    "tiktok": [
+     "#echoes",
+     "#commute",
+     "#citywalk",
+     "#leaveyourmark"
+    ],
+    "facebook": [
+     "#echoes",
+     "#citywalk"
+    ]
+   },
+   "caption": "Did you walk past this today?\n\nSomeone stood on that exact square of pavement and left a voice note there. On echoes, voices stay pinned to the spot where they were recorded, and with Echoes nearby on, your phone lets you know when you pass one.\n\nDo you take the same route every day? Yes or no.",
+   "renderer": "render2.py"
+  },
+  {
+   "id": "w6-02",
+   "date": "2026-12-17",
+   "theme": "city-glows-gold",
+   "video": "w6-02_goldcity_v1.mp4",
+   "end": "end_card_b",
+   "hook_mode": "counterintuitive",
+   "caption_style": "pov",
+   "hook_drafts": {
+    "tension": [
+     "What's hiding in your city at night?",
+     "Who's talking all over your city right now?",
+     "Why is your city whispering tonight?"
+    ],
+    "counterintuitive": [
+     "Why does this city glow gold at night?",
+     "What if those lights aren't streetlights?",
+     "Is your city louder at night than by day?"
+    ],
+    "feeling": [
+     "Ever looked at a city and felt it breathe?",
+     "Ever felt alone in a city of voices?",
+     "Ever wondered who's awake in every window?"
+    ],
+    "open_loop": [
+     "What are all these gold dots?",
+     "What happens when a city starts talking?",
+     "Which light is the one left for you?"
+    ]
+   },
+   "winner": "Why does this city glow gold at night?",
+   "screens": [
+    [
+     "Why does this city",
+     "glow gold at night?"
+    ],
+    [
+     "Not streetlights.",
+     "Voices people left."
+    ],
+    [
+     "Every gold dot",
+     "is someone's echo.",
+     "Tomorrow: Episode 2"
+    ]
+   ],
+   "shots": [
+    [
+     {
+      "clip": "promo_aerial",
+      "from": 0.0,
+      "dur": 2.2,
+      "speed": 1.0
+     },
+     {
+      "clip": "promo_hands",
+      "from": 0.0,
+      "dur": 0.8,
+      "speed": 1.0
+     }
+    ],
+    [
+     {
+      "still": "map_3d",
+      "dur": 1.3,
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "pan": [
+       10,
+       -30
+      ]
+     },
+     {
+      "clip": "ai_phone_map",
+      "from": 0.5,
+      "dur": 1.3,
+      "speed": 1.0
+     }
+    ],
+    [
+     {
+      "clip": "ai_finger_record",
+      "from": 0.0,
+      "dur": 0.55,
+      "speed": 1.0
+     },
+     {
+      "clip": "ar_portals",
+      "from": 0.0,
+      "dur": 2.05,
+      "speed": 0.55
+     }
+    ]
+   ],
+   "retention_notes": "Visible paradox at frame 0 (an aerial city full of gold pins) - the pattern that gave the best IG holds (w4-05, w4-06). v0 screen 2 'This is the echoes map' = brand reveal too early, swipe point -> 'Not streetlights. Voices people left.' flips the picture and pulls to the reveal. Payoff on the real map + record button: every gold dot is an echo. Tease line points to Friday's series episode.",
+   "caption_versions": {
+    "specificity": "Why does this city glow gold at night?\n\nOn the echoes map every gold marker is a voice note someone pinned to the exact spot they recorded it — a corner, a bridge, a doorstep. Tap one where you are and listen.\n\nWould your street be gold or dark? Gold or dark.",
+    "simplicity": "Why does this city glow gold at night?\n\nNot streetlights. Voices. Add yours on echoes.\n\nGold or dark — what's your street?",
+    "pov": "Why does this city glow gold at night?\n\nWe think a city should be measured by what people left in it, not by how many photos it gets. On echoes, every gold dot is a voice someone left at the spot where they said it.\n\nWould your street be gold or dark? Gold or dark."
+   },
+   "hashtags": {
+    "instagram": [
+     "#echoes",
+     "#citylights",
+     "#nightcity",
+     "#voicenotes",
+     "#leaveyourmark"
+    ],
+    "tiktok": [
+     "#echoes",
+     "#citylights",
+     "#nightcity",
+     "#leaveyourmark"
+    ],
+    "facebook": [
+     "#echoes",
+     "#citylights"
+    ]
+   },
+   "caption": "Why does this city glow gold at night?\n\nWe think a city should be measured by what people left in it, not by how many photos it gets. On echoes, every gold dot is a voice someone left at the spot where they said it.\n\nWould your street be gold or dark? Gold or dark.",
+   "renderer": "render2.py"
+  },
+  {
+   "id": "w6-03",
+   "date": "2026-12-18",
+   "theme": "series-ep2-promenade",
+   "video": "w6-03_promenade_v1.mp4",
+   "end": "end_card",
+   "hook_mode": "tension",
+   "caption_style": "specificity",
+   "hook_drafts": {
+    "tension": [
+     "Who said goodbye on this promenade?",
+     "Who didn't come back to this promenade?",
+     "What was said here before the rain?"
+    ],
+    "counterintuitive": [
+     "Why is it summer inside that circle?",
+     "Can a promenade remember a morning?",
+     "Is this place sadder than it looks?"
+    ],
+    "feeling": [
+     "Ever walked where someone left you?",
+     "Ever gone back to where it ended?",
+     "Ever wished a place could tell you more?"
+    ],
+    "open_loop": [
+     "What did this promenade hear in June?",
+     "Who stood in this circle at 6 a.m.?",
+     "What is this promenade still holding?"
+    ]
+   },
+   "winner": "Who said goodbye on this promenade?",
+   "screens": [
+    [
+     "Who said goodbye",
+     "on this promenade?"
+    ],
+    [
+     "Summer. 6 a.m.",
+     "Recorded right here."
+    ],
+    [
+     "Places can talk now.",
+     "Ep. 2: the promenade"
+    ]
+   ],
+   "shots": [
+    [
+     {
+      "still": "portal_promenade",
+      "dur": 3.0,
+      "zoom": [
+       1.14,
+       1.0
+      ],
+      "pan": [
+       0,
+       20
+      ]
+     }
+    ],
+    [
+     {
+      "clip": "ar_reflection",
+      "from": 3.0,
+      "dur": 2.6,
+      "speed": 1.0
+     }
+    ],
+    [
+     {
+      "clip": "ar_voicecard",
+      "from": 0.0,
+      "dur": 1.6,
+      "speed": 1.0
+     },
+     {
+      "clip": "promo_hands",
+      "from": 0.0,
+      "dur": 1.0,
+      "speed": 0.95
+     }
+    ]
+   ],
+   "retention_notes": "Series ep. 1 failed because the video never said 'series' and the hook named an invisible verb (audit wk5 #1/#3). Here frame 0 IS the promenade with a summer portal, the hook names it. v0 screen 2 'Someone recorded a Reflection' = jargon -> 'Summer. 6 a.m. Recorded right here.' = concrete time + place, raises 'what did they say?'. The answer is withheld on purpose; the series line on the last screen is the payoff + the reason to follow. Ep. 2 because the railing episode (w5-03) never aired (Metricool limit).",
+   "caption_versions": {
+    "specificity": "Who said goodbye on this promenade?\n\nEpisode 2 of “If this place could talk”: a seaside promenade, 6 a.m., one summer morning. On echoes a voice note or a short Reflection stays pinned to the exact spot where it was recorded — and only the people allowed can play it there.\n\nWould you go back to where yours ended? Yes or no. New place every Friday.",
+    "simplicity": "Who said goodbye on this promenade?\n\nPlaces can talk now. Episode 2 of “If this place could talk”.\n\nWould you go back? Yes or no. New place every Friday.",
+    "pov": "Who said goodbye on this promenade?\n\nWe think the places where things end deserve to keep a little of it. Episode 2 of “If this place could talk” — on echoes, a voice stays where it was said.\n\nWould you go back? Yes or no. New place every Friday."
+   },
+   "hashtags": {
+    "instagram": [
+     "#echoes",
+     "#ifthisplacecouldtalk",
+     "#promenade",
+     "#goodbye",
+     "#leaveyourmark"
+    ],
+    "tiktok": [
+     "#echoes",
+     "#ifthisplacecouldtalk",
+     "#goodbye",
+     "#leaveyourmark"
+    ],
+    "facebook": [
+     "#echoes",
+     "#ifthisplacecouldtalk"
+    ]
+   },
+   "caption": "Who said goodbye on this promenade?\n\nEpisode 2 of “If this place could talk”: a seaside promenade, 6 a.m., one summer morning. On echoes a voice note or a short Reflection stays pinned to the exact spot where it was recorded — and only the people allowed can play it there.\n\nWould you go back to where yours ended? Yes or no. New place every Friday.",
+   "renderer": "render2.py"
+  },
+  {
+   "id": "w6-04",
+   "date": "2026-12-19",
+   "theme": "old-street-hometown",
+   "video": "w6-04_oldstreet_v1.mp4",
+   "end": "end_card_b",
+   "hook_mode": "feeling",
+   "caption_style": "simplicity",
+   "hook_drafts": {
+    "tension": [
+     "Will your old street recognise you?",
+     "Who's still waiting on your old street?",
+     "What changed on your street while you left?"
+    ],
+    "counterintuitive": [
+     "Is your hometown the only place you're a stranger?",
+     "Can you miss a street?",
+     "Why do old streets feel smaller?"
+    ],
+    "feeling": [
+     "Who still lives on your old street?",
+     "Ever walked past your old house and slowed down?",
+     "Ever felt 15 again on one corner?"
+    ],
+    "open_loop": [
+     "Which corner of your hometown still knows you?",
+     "What would your old street say back?",
+     "What did you leave on your old street?"
+    ]
+   },
+   "winner": "Who still lives on your old street?",
+   "screens": [
+    [
+     "Who still lives on",
+     "your old street?"
+    ],
+    [
+     "The school gate.",
+     "The corner shop."
+    ],
+    [
+     "Leave a voice there",
+     "for those who stayed.",
+     "Tomorrow: a gift"
+    ]
+   ],
+   "shots": [
+    [
+     {
+      "clip": "ai_street_orb",
+      "from": 0.0,
+      "dur": 1.8,
+      "speed": 1.0
+     },
+     {
+      "clip": "ai_alley_orb",
+      "from": 1.0,
+      "dur": 1.2,
+      "speed": 1.0
+     }
+    ],
+    [
+     {
+      "clip": "ai_city_grid",
+      "from": 2.0,
+      "dur": 1.3,
+      "speed": 1.0
+     },
+     {
+      "still": "map_2d",
+      "dur": 1.3,
+      "zoom": [
+       1.15,
+       1.0
+      ],
+      "pan": [
+       0,
+       0
+      ]
+     }
+    ],
+    [
+     {
+      "clip": "ai_finger_record",
+      "from": 0.0,
+      "dur": 0.55,
+      "speed": 1.0
+     },
+     {
+      "clip": "ar_voicecard",
+      "from": 0.7,
+      "dur": 2.05,
+      "speed": 1.0
+     }
+    ]
+   ],
+   "retention_notes": "Last weekend before the holidays: people travel home. v0 screen 2 'Going home for the holidays?' repeated the hook -> two concrete places everyone has (school gate, corner shop) = recognition, no explanation. Payoff = the action, plus tomorrow's tease. Frame 0 = a person alone on a street with an echo appearing, matching 'your old street'.",
+   "caption_versions": {
+    "specificity": "Who still lives on your old street?\n\nThe school gate, the corner shop, the bench outside your first friend's house. If you're home this weekend, record a voice note at one of them on echoes — it stays pinned to that spot for whoever you choose: everyone, friends or specific people.\n\nStill in touch with anyone from your old street? Yes or no.",
+    "simplicity": "Who still lives on your old street?\n\nGoing home this weekend? Leave a voice at the school gate. For the ones who stayed.\n\nStill in touch with anyone from there? Yes or no.",
+    "pov": "Who still lives on your old street?\n\nWe think the friends who stayed deserve more than a 'we should catch up'. Leave them a voice where you grew up.\n\nStill in touch with anyone from there? Yes or no."
+   },
+   "hashtags": {
+    "instagram": [
+     "#echoes",
+     "#hometown",
+     "#homefortheholidays",
+     "#childhoodfriends",
+     "#leaveyourmark"
+    ],
+    "tiktok": [
+     "#echoes",
+     "#hometown",
+     "#homefortheholidays",
+     "#leaveyourmark"
+    ],
+    "facebook": [
+     "#echoes",
+     "#hometown"
+    ]
+   },
+   "caption": "Who still lives on your old street?\n\nGoing home this weekend? Leave a voice at the school gate. For the ones who stayed.\n\nStill in touch with anyone from there? Yes or no.",
+   "renderer": "render2.py"
+  },
+  {
+   "id": "w6-05",
+   "date": "2026-12-20",
+   "theme": "a-place-as-a-gift",
+   "video": "w6-05_giftplace_v1.mp4",
+   "end": "end_card",
+   "hook_mode": "counterintuitive",
+   "caption_style": "specificity",
+   "hook_drafts": {
+    "tension": [
+     "What if they never find your gift?",
+     "Running out of time for a gift?",
+     "Bought them something they'll forget by March?"
+    ],
+    "counterintuitive": [
+     "Can a place be a Christmas gift?",
+     "Why is the best gift free this year?",
+     "Can you wrap a street corner?"
+    ],
+    "feeling": [
+     "Ever given a gift that made them cry?",
+     "Ever wanted to say it but not on the phone?",
+     "Ever had a spot that was only yours two?"
+    ],
+    "open_loop": [
+     "Where would you hide a gift no one can see?",
+     "What's waiting for her at the old café?",
+     "What did he leave at their first spot?"
+    ]
+   },
+   "winner": "Can a place be a Christmas gift?",
+   "screens": [
+    [
+     "Can a place be",
+     "a Christmas gift?"
+    ],
+    [
+     "Say it where",
+     "you two began."
+    ],
+    [
+     "Set it to only them.",
+     "Then send them there.",
+     "Next: longest night"
+    ]
+   ],
+   "shots": [
+    [
+     {
+      "clip": "ai_beanie_raise",
+      "from": 2.0,
+      "dur": 3.0,
+      "speed": 1.0
+     }
+    ],
+    [
+     {
+      "clip": "ar_portals",
+      "from": 0.1,
+      "dur": 1.1,
+      "speed": 0.9
+     },
+     {
+      "still": "portal_waterfront",
+      "dur": 1.5,
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "pan": [
+       0,
+       -15
+      ]
+     }
+    ],
+    [
+     {
+      "clip": "ar_voicecard",
+      "from": 0.2,
+      "dur": 1.3,
+      "speed": 1.0
+     },
+     {
+      "clip": "ai_woman_smile",
+      "from": 0.2,
+      "dur": 1.3,
+      "speed": 1.0
+     }
+    ]
+   ],
+   "retention_notes": "Sunday before Christmas, last-minute-gift mood. v0 screen 2 'Record a voice note' = instruction too early -> 'Say it where you two began.' = an emotional specific, keeps the 'how is a place a gift?' loop open one more beat. Payoff = the real mechanic (visibility: specific people) + send them there. Frame 0 = a woman raising her phone to a golden orb and smiling = 'receiving a gift'.",
+   "caption_versions": {
+    "specificity": "Can a place be a Christmas gift?\n\nGo to the spot where you two began — the bus stop, the bench, the café table. Record a voice note there on echoes and set it so only they can hear it. Then send them there. It plays at that spot.\n\nDo you two have a spot? Yes or no.",
+    "simplicity": "Can a place be a Christmas gift?\n\nSay it where you began. Only they can hear it. Free on echoes.\n\nDo you two have a spot? Yes or no.",
+    "pov": "Can a place be a Christmas gift?\n\nWe think the best gift this year doesn't fit under a tree. It's your voice, waiting where it all started.\n\nDo you two have a spot? Yes or no."
+   },
+   "hashtags": {
+    "instagram": [
+     "#echoes",
+     "#christmasgift",
+     "#giftideas",
+     "#couplegoals",
+     "#leaveyourmark"
+    ],
+    "tiktok": [
+     "#echoes",
+     "#christmasgift",
+     "#lastminutegift",
+     "#leaveyourmark"
+    ],
+    "facebook": [
+     "#echoes",
+     "#christmasgift"
+    ]
+   },
+   "caption": "Can a place be a Christmas gift?\n\nGo to the spot where you two began — the bus stop, the bench, the café table. Record a voice note there on echoes and set it so only they can hear it. Then send them there. It plays at that spot.\n\nDo you two have a spot? Yes or no.",
+   "renderer": "render2.py"
+  },
+  {
+   "id": "w6-06",
+   "date": "2026-12-21",
+   "theme": "longest-night-solstice",
+   "video": "w6-06_longestnight_v1.mp4",
+   "end": "end_card_b",
+   "hook_mode": "feeling",
+   "caption_style": "simplicity",
+   "hook_drafts": {
+    "tension": [
+     "Can you make it to sunrise?",
+     "Who's alone tonight, the longest night?",
+     "What do you say when the night won't end?"
+    ],
+    "counterintuitive": [
+     "Is the longest night the best one to speak?",
+     "Why do voices sound different at 2 a.m.?",
+     "Is tonight the darkest or the turning point?"
+    ],
+    "feeling": [
+     "Who's still awake on the longest night?",
+     "Ever needed a voice at 3 a.m.?",
+     "Who do you think about when it's this dark?"
+    ],
+    "open_loop": [
+     "What will they hear at sunrise?",
+     "What's waiting on their way to work?",
+     "Who left this by the window tonight?"
+    ]
+   },
+   "winner": "Who's still awake on the longest night?",
+   "screens": [
+    [
+     "Who's still awake on",
+     "the longest night?"
+    ],
+    [
+     "Leave a voice",
+     "on their way to work."
+    ],
+    [
+     "The night ends.",
+     "Your voice stays.",
+     "Tomorrow: talk back"
+    ]
+   ],
+   "shots": [
+    [
+     {
+      "clip": "ar_reflection",
+      "from": 1.0,
+      "dur": 3.0,
+      "speed": 1.0
+     }
+    ],
+    [
+     {
+      "clip": "ai_finger_record",
+      "from": 0.0,
+      "dur": 0.55,
+      "speed": 1.0
+     },
+     {
+      "clip": "ar_voicecard",
+      "from": 0.0,
+      "dur": 2.05,
+      "speed": 1.0
+     }
+    ],
+    [
+     {
+      "still": "map_2d",
+      "dur": 1.3,
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "pan": [
+       20,
+       10
+      ]
+     },
+     {
+      "clip": "ai_woman_listen",
+      "from": 0.2,
+      "dur": 1.3,
+      "speed": 1.0
+     }
+    ]
+   ],
+   "retention_notes": "21 December = winter solstice in the northern hemisphere (most of the audience). Hook frame = the real app's window at night with a golden portal (real footage at frame 0). v0 screen 2 'echoes lets you pin voice notes' = feature line -> 'Leave a voice on their way to work.' gives a concrete act + someone else in the story. Payoff 'The night ends. Your voice stays.' closes the solstice metaphor. Tease points to Tuesday.",
+   "caption_versions": {
+    "specificity": "Who's still awake on the longest night?\n\nTonight is the longest night of the year in the northern half of the world. Record a voice note on the street they'll walk tomorrow morning, set it to only them, and with Echoes nearby on their phone lets them know when they pass it.\n\nNight owl or early bird? One word.",
+    "simplicity": "Who's still awake on the longest night?\n\nLeave a voice on their way to work. The night ends. Your voice stays.\n\nNight owl or early bird? One word.",
+    "pov": "Who's still awake on the longest night?\n\nWe think the darkest night of the year is the right one to say the thing you keep not saying. Leave it where they'll walk at dawn.\n\nNight owl or early bird? One word."
+   },
+   "hashtags": {
+    "instagram": [
+     "#echoes",
+     "#wintersolstice",
+     "#longestnight",
+     "#nightowl",
+     "#leaveyourmark"
+    ],
+    "tiktok": [
+     "#echoes",
+     "#wintersolstice",
+     "#longestnight",
+     "#leaveyourmark"
+    ],
+    "facebook": [
+     "#echoes",
+     "#wintersolstice"
+    ]
+   },
+   "caption": "Who's still awake on the longest night?\n\nLeave a voice on their way to work. The night ends. Your voice stays.\n\nNight owl or early bird? One word.",
+   "renderer": "render2.py"
+  },
+  {
+   "id": "w6-07",
+   "date": "2026-12-22",
+   "theme": "talk-back-to-a-place",
+   "video": "w6-07_talkback_v1.mp4",
+   "end": "end_card",
+   "hook_mode": "counterintuitive",
+   "caption_style": "simplicity",
+   "hook_drafts": {
+    "tension": [
+     "Someone left this for you. Will you answer?",
+     "What if no one ever answers your voice?",
+     "Who's waiting for a reply on this bench?"
+    ],
+    "counterintuitive": [
+     "Can you talk back to a park bench?",
+     "Can two strangers talk without meeting?",
+     "Is a reply better when you're standing there?"
+    ],
+    "feeling": [
+     "Ever wanted to answer a stranger's note?",
+     "Ever felt heard by someone you never met?",
+     "Ever found words meant for someone like you?"
+    ],
+    "open_loop": [
+     "What did the bench say last night?",
+     "Who answered the voice on this bench?",
+     "What happens when you reply to a place?"
+    ]
+   },
+   "winner": "Can you talk back to a park bench?",
+   "screens": [
+    [
+     "Can you talk back",
+     "to a park bench?"
+    ],
+    [
+     "Someone left a voice",
+     "on it last night."
+    ],
+    [
+     "Listen. Comment.",
+     "Without ever meeting."
+    ]
+   ],
+   "shots": [
+    [
+     {
+      "clip": "ai_bench_ui",
+      "from": 0.0,
+      "dur": 2.1,
+      "speed": 1.0
+     },
+     {
+      "clip": "ar_portals",
+      "from": 0.2,
+      "dur": 0.9,
+      "speed": 1.0
+     }
+    ],
+    [
+     {
+      "clip": "ar_voicecard",
+      "from": 0.1,
+      "dur": 2.6,
+      "speed": 1.0
+     }
+    ],
+    [
+     {
+      "clip": "ai_woman_listen",
+      "from": 1.8,
+      "dur": 1.6,
+      "speed": 1.0
+     },
+     {
+      "still": "map_3d",
+      "dur": 1.0,
+      "zoom": [
+       1.1,
+       1.0
+      ],
+      "pan": [
+       0,
+       0
+      ]
+     }
+    ]
+   ],
+   "retention_notes": "Visible paradox at frame 0: an AR bench with a voice card and waveform, so the 'talk back to a bench' question is answered by the picture. v0 screen 3 'echoes is free to leave, listen, comment and message' = list -> 'Listen. Comment. Without ever meeting.' = rhythm + the human payoff. No tease (last post of the week; don't promise next week's content).",
+   "caption_versions": {
+    "specificity": "Can you talk back to a park bench?\n\nSomeone left a voice note on this bench last night. On echoes you can listen at the spot, then comment or send a message — free — without ever meeting the person who left it.\n\nWould you answer a stranger? Yes or no.",
+    "simplicity": "Can you talk back to a park bench?\n\nSomeone left a voice on it. You can listen, then comment. Without ever meeting.\n\nWould you answer a stranger? Yes or no.",
+    "pov": "Can you talk back to a park bench?\n\nWe think the best conversations start with someone you'll never meet, in a place you both stood. On echoes, a voice stays where it was said — and you can answer.\n\nWould you answer a stranger? Yes or no."
+   },
+   "hashtags": {
+    "instagram": [
+     "#echoes",
+     "#parkbench",
+     "#strangers",
+     "#voicenotes",
+     "#leaveyourmark"
+    ],
+    "tiktok": [
+     "#echoes",
+     "#parkbench",
+     "#strangers",
+     "#leaveyourmark"
+    ],
+    "facebook": [
+     "#echoes",
+     "#parkbench"
+    ]
+   },
+   "caption": "Can you talk back to a park bench?\n\nSomeone left a voice on it. You can listen, then comment. Without ever meeting.\n\nWould you answer a stranger? Yes or no.",
+   "renderer": "render2.py"
+  }
+ ]
+}
